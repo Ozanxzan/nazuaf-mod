@@ -1,12 +1,12 @@
 {
-  "merged_at": "2026-11-29T08:36:24.237Z",
+  "merged_at": "2026-11-29T17:38:44.836Z",
   "sources": {
     "an1": {
-      "ok": 16731,
+      "ok": 16980,
       "fail": 0,
       "skipped_not_app": 65,
       "fallback_wp": 0,
-      "lines": 16796
+      "lines": 17045
     },
     "apkmody-retry": {
       "ok": 1802,
@@ -16,23 +16,23 @@
       "lines": 1802
     },
     "apkmody": {
-      "ok": 10776,
+      "ok": 10826,
       "fail": 0,
       "skipped_not_app": 0,
-      "fallback_wp": 6317,
-      "lines": 10776
+      "fallback_wp": 6367,
+      "lines": 10826
     },
     "modyolo": {
-      "ok": 25262,
+      "ok": 25324,
       "fail": 2,
       "skipped_not_app": 0,
       "fallback_wp": 0,
-      "lines": 25264
+      "lines": 25326
     }
   },
-  "server_entries": 54571,
+  "server_entries": 54932,
   "merged_entries": 30880,
-  "duplicates_merged": 23691,
+  "duplicates_merged": 24052,
   "skipped_invalid": [],
   "by_type": {
     "game": 22850,
@@ -58,10 +58,10 @@
   },
   "by_sources": {
     "an1+apkmody": 880,
+    "an1": 3329,
     "apkmody": 4727,
     "apkmody+modyolo": 71,
     "modyolo": 21847,
-    "an1": 3329,
     "an1+apkmody+modyolo": 7,
     "an1+modyolo": 19
   }
