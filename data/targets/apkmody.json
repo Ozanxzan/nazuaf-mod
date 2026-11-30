@@ -1,5 +1,75 @@
 [
   {
+    "slug": "9gag",
+    "url": "https://apkmody.com/apps/9gag",
+    "wp_id": 3809,
+    "modified": "2026-11-30T16:23:31",
+    "title": "9GAG"
+  },
+  {
+    "slug": "deepseek",
+    "url": "https://apkmody.com/apps/deepseek",
+    "wp_id": 26466,
+    "modified": "2026-11-30T16:22:59",
+    "title": "DeepSeek"
+  },
+  {
+    "slug": "cast-to-tv-chromecast-roku-tv",
+    "url": "https://apkmody.com/apps/cast-to-tv-chromecast-roku-tv",
+    "wp_id": 121784,
+    "modified": "2026-11-30T16:22:29",
+    "title": "Cast to TV+ Chromecast Roku TV"
+  },
+  {
+    "slug": "oh-private-web-browser",
+    "url": "https://apkmody.com/apps/oh-private-web-browser",
+    "wp_id": 29880,
+    "modified": "2026-11-30T16:21:57",
+    "title": "OH Private Web Browser"
+  },
+  {
+    "slug": "oh-web-browser",
+    "url": "https://apkmody.com/apps/oh-web-browser",
+    "wp_id": 81247,
+    "modified": "2026-11-30T16:21:27",
+    "title": "OH Web Browser"
+  },
+  {
+    "slug": "mx-player",
+    "url": "https://apkmody.com/apps/mx-player",
+    "wp_id": 10434,
+    "modified": "2026-11-30T16:20:56",
+    "title": "MX Player"
+  },
+  {
+    "slug": "netflix",
+    "url": "https://apkmody.com/apps/netflix",
+    "wp_id": 371,
+    "modified": "2026-11-30T16:20:24",
+    "title": "Netflix"
+  },
+  {
+    "slug": "proton-vpn",
+    "url": "https://apkmody.com/apps/proton-vpn",
+    "wp_id": 11106,
+    "modified": "2026-11-30T16:19:51",
+    "title": "Proton VPN"
+  },
+  {
+    "slug": "xeq",
+    "url": "https://apkmody.com/apps/xeq",
+    "wp_id": 24020,
+    "modified": "2026-11-30T16:19:16",
+    "title": "XEQ"
+  },
+  {
+    "slug": "system-monitor-cpu-ram-battery",
+    "url": "https://apkmody.com/apps/system-monitor-cpu-ram-battery",
+    "wp_id": 121393,
+    "modified": "2026-11-30T16:18:46",
+    "title": "System Monitor Cpu Ram Battery"
+  },
+  {
     "slug": "march-of-nations",
     "url": "https://apkmody.com/games/march-of-nations",
     "wp_id": 23841,
@@ -110,13 +180,6 @@
     "wp_id": 23985,
     "modified": "2026-11-29T13:13:05",
     "title": "Indus Battle Royale Mobile"
-  },
-  {
-    "slug": "xeq",
-    "url": "https://apkmody.com/apps/xeq",
-    "wp_id": 24020,
-    "modified": "2026-11-29T13:12:16",
-    "title": "XEQ"
   },
   {
     "slug": "csr-3",
@@ -868,18 +931,18 @@
     "title": "Transformers: Tactical Arena"
   },
   {
-    "slug": "youtube-morphe",
-    "url": "https://apkmody.com/apps/youtube-morphe",
-    "wp_id": 78636,
-    "modified": "2026-11-29T01:03:17",
-    "title": "YouTube Morphe"
-  },
-  {
     "slug": "enpass-password-manager",
     "url": "https://apkmody.com/apps/enpass-password-manager",
     "wp_id": 24736,
     "modified": "2026-11-29T01:03:17",
     "title": "Enpass Password Manager"
+  },
+  {
+    "slug": "youtube-morphe",
+    "url": "https://apkmody.com/apps/youtube-morphe",
+    "wp_id": 78636,
+    "modified": "2026-11-29T01:03:17",
+    "title": "YouTube Morphe"
   },
   {
     "slug": "weekend-warriors-mma",
@@ -978,13 +1041,6 @@
     "wp_id": 24775,
     "modified": "2026-11-29T00:57:39",
     "title": "Undersea Solitaire Tripeaks"
-  },
-  {
-    "slug": "oh-web-browser",
-    "url": "https://apkmody.com/apps/oh-web-browser",
-    "wp_id": 81247,
-    "modified": "2026-11-29T00:57:35",
-    "title": "OH Web Browser"
   },
   {
     "slug": "chernofear-evil-of-pripyat",
@@ -1293,13 +1349,6 @@
     "wp_id": 22786,
     "modified": "2026-11-28T12:24:56",
     "title": "Utool"
-  },
-  {
-    "slug": "deepseek",
-    "url": "https://apkmody.com/apps/deepseek",
-    "wp_id": 26466,
-    "modified": "2026-11-28T12:23:55",
-    "title": "DeepSeek"
   },
   {
     "slug": "investing-com",
@@ -1741,6 +1790,13 @@
     "wp_id": 119721,
     "modified": "2026-11-27T15:53:56",
     "title": "BoldVoice &#8211; Accent Training"
+  },
+  {
+    "slug": "sketchar",
+    "url": "https://apkmody.com/apps/sketchar",
+    "wp_id": 230,
+    "modified": "2026-11-27T15:53:10",
+    "title": "SketchAR"
   },
   {
     "slug": "toontap",
@@ -3269,13 +3325,6 @@
     "title": "CalenGoo"
   },
   {
-    "slug": "oh-private-web-browser",
-    "url": "https://apkmody.com/apps/oh-private-web-browser",
-    "wp_id": 29880,
-    "modified": "2026-11-25T15:45:02",
-    "title": "OH Private Web Browser"
-  },
-  {
     "slug": "greentuber-ad-blocker",
     "url": "https://apkmody.com/apps/greentuber-ad-blocker",
     "wp_id": 118563,
@@ -3652,13 +3701,6 @@
     "wp_id": 27440,
     "modified": "2026-11-22T22:27:05",
     "title": "Lucky Offense"
-  },
-  {
-    "slug": "be-brave-barb",
-    "url": "https://apkmody.com/games/be-brave-barb",
-    "wp_id": 27430,
-    "modified": "2026-11-22T22:26:44",
-    "title": "Be Brave, Barb"
   },
   {
     "slug": "vanlife-simulator",
@@ -4758,6 +4800,13 @@
     "wp_id": 5931,
     "modified": "2026-11-22T11:17:35",
     "title": "FunEasyLearn"
+  },
+  {
+    "slug": "youcut",
+    "url": "https://apkmody.com/apps/youcut",
+    "wp_id": 696,
+    "modified": "2026-11-22T11:16:35",
+    "title": "YouCut"
   },
   {
     "slug": "grammar-check-by-ai-writing",
@@ -9695,6 +9744,13 @@
     "title": "Sengodai"
   },
   {
+    "slug": "skateboard-party-3-pro",
+    "url": "https://apkmody.com/games/skateboard-party-3-pro",
+    "wp_id": 89804,
+    "modified": "2026-11-17T15:56:53",
+    "title": "Skateboard Party 3 Pro"
+  },
+  {
     "slug": "five-nights-at-freddys-secret-of-the-mimic",
     "url": "https://apkmody.com/games/five-nights-at-freddys-secret-of-the-mimic",
     "wp_id": 89866,
@@ -9875,13 +9931,6 @@
     "wp_id": 93333,
     "modified": "2026-11-17T15:37:28",
     "title": "Cat Quest III"
-  },
-  {
-    "slug": "gada-electronics-business-inc",
-    "url": "https://apkmody.com/games/gada-electronics-business-inc",
-    "wp_id": 93350,
-    "modified": "2026-11-17T15:37:18",
-    "title": "Gada Electronics Business Inc"
   },
   {
     "slug": "mystic-pillars-x-kantara",
@@ -10127,6 +10176,13 @@
     "wp_id": 96181,
     "modified": "2026-11-16T17:07:31",
     "title": "Tomb Raider I-III Remastered"
+  },
+  {
+    "slug": "subnautica-below-zero",
+    "url": "https://apkmody.com/games/subnautica-below-zero",
+    "wp_id": 96016,
+    "modified": "2026-11-16T17:07:16",
+    "title": "Subnautica: Below Zero"
   },
   {
     "slug": "black-hole-hero-vice-vegas",
@@ -11597,13 +11653,6 @@
     "wp_id": 3825,
     "modified": "2026-11-13T00:49:41",
     "title": "Battle Towers"
-  },
-  {
-    "slug": "9gag",
-    "url": "https://apkmody.com/apps/9gag",
-    "wp_id": 3809,
-    "modified": "2026-11-13T00:49:24",
-    "title": "9GAG"
   },
   {
     "slug": "zombie-slayer",
@@ -15211,13 +15260,6 @@
     "title": "Forge Defense"
   },
   {
-    "slug": "netflix",
-    "url": "https://apkmody.com/apps/netflix",
-    "wp_id": 371,
-    "modified": "2026-11-04T18:26:42",
-    "title": "Netflix"
-  },
-  {
     "slug": "ninja-hands",
     "url": "https://apkmody.com/games/ninja-hands",
     "wp_id": 382,
@@ -16275,13 +16317,6 @@
     "title": "Nicegram: AI x Dual Telegram"
   },
   {
-    "slug": "mx-player",
-    "url": "https://apkmody.com/apps/mx-player",
-    "wp_id": 10434,
-    "modified": "2026-10-02T17:53:22",
-    "title": "MX Player"
-  },
-  {
     "slug": "hitman-sniper",
     "url": "https://apkmody.com/games/hitman-sniper",
     "wp_id": 7225,
@@ -16371,13 +16406,6 @@
     "wp_id": 19114,
     "modified": "2026-10-01T18:31:08",
     "title": "Snake Clash!"
-  },
-  {
-    "slug": "proton-vpn",
-    "url": "https://apkmody.com/apps/proton-vpn",
-    "wp_id": 11106,
-    "modified": "2026-10-01T18:28:22",
-    "title": "Proton VPN"
   },
   {
     "slug": "librera-pro-book-reader",
@@ -16842,18 +16870,18 @@
     "title": "Talksy: Communication Skills"
   },
   {
-    "slug": "fonts-keyboard-themes-emoji",
-    "url": "https://apkmody.com/apps/fonts-keyboard-themes-emoji",
-    "wp_id": 122671,
-    "modified": "2026-09-28T23:21:18",
-    "title": "Fonts Keyboard Themes &#038; Emoji"
-  },
-  {
     "slug": "learn-spanish-with-ai-amigo",
     "url": "https://apkmody.com/apps/learn-spanish-with-ai-amigo",
     "wp_id": 122673,
     "modified": "2026-09-28T23:20:37",
     "title": "Learn Spanish with AI: Amigo"
+  },
+  {
+    "slug": "video-player-anyplay",
+    "url": "https://apkmody.com/apps/video-player-anyplay",
+    "wp_id": 122675,
+    "modified": "2026-09-28T23:20:00",
+    "title": "Video Player &#8211; AnyPlay"
   },
   {
     "slug": "bible-widgets",
@@ -16975,13 +17003,6 @@
     "title": "Calculator TV"
   },
   {
-    "slug": "cast-to-tv-chromecast-roku-tv",
-    "url": "https://apkmody.com/apps/cast-to-tv-chromecast-roku-tv",
-    "wp_id": 121784,
-    "modified": "2026-09-28T00:01:17",
-    "title": "Cast to TV+ Chromecast Roku TV"
-  },
-  {
     "slug": "multitimer-multiple-timers",
     "url": "https://apkmody.com/apps/multitimer-multiple-timers",
     "wp_id": 121772,
@@ -17080,11 +17101,11 @@
     "title": "ihancer &#8211; AI image enhancer"
   },
   {
-    "slug": "netmonitor-5g-cell-wifi",
-    "url": "https://apkmody.com/apps/netmonitor-5g-cell-wifi",
-    "wp_id": 121822,
-    "modified": "2026-09-27T23:30:53",
-    "title": "Netmonitor: 5G, Cell &#038; WiFi"
+    "slug": "anime-drawing-manga-lesson",
+    "url": "https://apkmody.com/apps/anime-drawing-manga-lesson",
+    "wp_id": 121826,
+    "modified": "2026-09-27T23:30:13",
+    "title": "Anime Drawing &#038; Manga Lesson"
   },
   {
     "slug": "proton-mail-encrypted-email",
@@ -20571,13 +20592,6 @@
     "wp_id": 121382,
     "modified": "2026-09-21T23:12:52",
     "title": "SeriesGuide: Track TV &#038; Movies"
-  },
-  {
-    "slug": "system-monitor-cpu-ram-battery",
-    "url": "https://apkmody.com/apps/system-monitor-cpu-ram-battery",
-    "wp_id": 121393,
-    "modified": "2026-09-21T23:12:03",
-    "title": "System Monitor Cpu Ram Battery"
   },
   {
     "slug": "ronin-the-last-samurai",
