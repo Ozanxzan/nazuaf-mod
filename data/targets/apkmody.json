@@ -1,5 +1,537 @@
 [
   {
+    "slug": "my-movie",
+    "url": "https://apkmody.com/apps/my-movie",
+    "wp_id": 13383,
+    "modified": "2026-12-01T07:19:22",
+    "title": "My Movie"
+  },
+  {
+    "slug": "youtube-music",
+    "url": "https://apkmody.com/apps/youtube-music",
+    "wp_id": 717,
+    "modified": "2026-12-01T07:17:52",
+    "title": "YouTube Music"
+  },
+  {
+    "slug": "vllo",
+    "url": "https://apkmody.com/apps/vllo",
+    "wp_id": 7341,
+    "modified": "2026-12-01T07:17:19",
+    "title": "VLLO"
+  },
+  {
+    "slug": "truecaller-2",
+    "url": "https://apkmody.com/apps/truecaller-2",
+    "wp_id": 628,
+    "modified": "2026-12-01T07:16:41",
+    "title": "TrueCaller"
+  },
+  {
+    "slug": "textra-sms",
+    "url": "https://apkmody.com/apps/textra-sms",
+    "wp_id": 2683,
+    "modified": "2026-12-01T07:16:04",
+    "title": "Textra SMS"
+  },
+  {
+    "slug": "terabox",
+    "url": "https://apkmody.com/apps/terabox",
+    "wp_id": 10930,
+    "modified": "2026-12-01T07:15:30",
+    "title": "TeraBox"
+  },
+  {
+    "slug": "telegram",
+    "url": "https://apkmody.com/apps/telegram",
+    "wp_id": 1014,
+    "modified": "2026-12-01T07:14:53",
+    "title": "Telegram"
+  },
+  {
+    "slug": "stellio-music-and-mp3-player",
+    "url": "https://apkmody.com/apps/stellio-music-and-mp3-player",
+    "wp_id": 121926,
+    "modified": "2026-12-01T07:14:05",
+    "title": "Stellio &#8211; Music and mp3 Player"
+  },
+  {
+    "slug": "snaptube",
+    "url": "https://apkmody.com/apps/snaptube",
+    "wp_id": 543,
+    "modified": "2026-12-01T07:13:35",
+    "title": "Snaptube"
+  },
+  {
+    "slug": "smart-launcher-6",
+    "url": "https://apkmody.com/apps/smart-launcher-6",
+    "wp_id": 9733,
+    "modified": "2026-12-01T07:13:04",
+    "title": "Smart Launcher 6"
+  },
+  {
+    "slug": "shazam",
+    "url": "https://apkmody.com/apps/shazam",
+    "wp_id": 4514,
+    "modified": "2026-12-01T07:12:34",
+    "title": "Shazam"
+  },
+  {
+    "slug": "picsart",
+    "url": "https://apkmody.com/apps/picsart",
+    "wp_id": 490,
+    "modified": "2026-12-01T07:12:03",
+    "title": "Picsart"
+  },
+  {
+    "slug": "mobile-scanner-app-scan-pdf",
+    "url": "https://apkmody.com/apps/mobile-scanner-app-scan-pdf",
+    "wp_id": 123202,
+    "modified": "2026-12-01T07:11:32",
+    "title": "Mobile Scanner App &#8211; Scan PDF"
+  },
+  {
+    "slug": "macrodroid-device-automation",
+    "url": "https://apkmody.com/apps/macrodroid-device-automation",
+    "wp_id": 118501,
+    "modified": "2026-12-01T07:10:59",
+    "title": "MacroDroid &#8211; Device Automation"
+  },
+  {
+    "slug": "lingodeer",
+    "url": "https://apkmody.com/apps/lingodeer",
+    "wp_id": 11698,
+    "modified": "2026-12-01T07:08:36",
+    "title": "LingoDeer"
+  },
+  {
+    "slug": "adobe-lightroom",
+    "url": "https://apkmody.com/apps/adobe-lightroom",
+    "wp_id": 1546,
+    "modified": "2026-12-01T07:08:00",
+    "title": "Adobe Lightroom"
+  },
+  {
+    "slug": "librera-pro-book-reader",
+    "url": "https://apkmody.com/apps/librera-pro-book-reader",
+    "wp_id": 120859,
+    "modified": "2026-12-01T07:07:25",
+    "title": "Librera PRO &#8211; Book Reader"
+  },
+  {
+    "slug": "inshot-pro",
+    "url": "https://apkmody.com/apps/inshot-pro",
+    "wp_id": 584,
+    "modified": "2026-12-01T07:06:54",
+    "title": "InShot"
+  },
+  {
+    "slug": "easy-notes",
+    "url": "https://apkmody.com/apps/easy-notes",
+    "wp_id": 6473,
+    "modified": "2026-12-01T07:06:23",
+    "title": "Easy Notes"
+  },
+  {
+    "slug": "duolingo",
+    "url": "https://apkmody.com/apps/duolingo",
+    "wp_id": 622,
+    "modified": "2026-12-01T07:05:43",
+    "title": "Duolingo"
+  },
+  {
+    "slug": "castle",
+    "url": "https://apkmody.com/apps/castle",
+    "wp_id": 28564,
+    "modified": "2026-12-01T07:04:38",
+    "title": "Castle"
+  },
+  {
+    "slug": "super-dark-deception",
+    "url": "https://apkmody.com/games/super-dark-deception",
+    "wp_id": 23338,
+    "modified": "2026-12-01T01:58:34",
+    "title": "Super Dark Deception"
+  },
+  {
+    "slug": "water-tracker",
+    "url": "https://apkmody.com/apps/water-tracker",
+    "wp_id": 23342,
+    "modified": "2026-12-01T01:55:04",
+    "title": "Water Tracker: Hydro Coach PRO"
+  },
+  {
+    "slug": "face-me",
+    "url": "https://apkmody.com/apps/face-me",
+    "wp_id": 23345,
+    "modified": "2026-12-01T01:54:09",
+    "title": "Face Me"
+  },
+  {
+    "slug": "horizon-camera",
+    "url": "https://apkmody.com/apps/horizon-camera",
+    "wp_id": 23348,
+    "modified": "2026-12-01T01:53:29",
+    "title": "Horizon Camera"
+  },
+  {
+    "slug": "special-forces-group-3",
+    "url": "https://apkmody.com/games/special-forces-group-3",
+    "wp_id": 23361,
+    "modified": "2026-12-01T01:52:41",
+    "title": "Special Forces Group 3"
+  },
+  {
+    "slug": "project-decay",
+    "url": "https://apkmody.com/games/project-decay",
+    "wp_id": 23364,
+    "modified": "2026-12-01T01:51:54",
+    "title": "Project DECAY"
+  },
+  {
+    "slug": "vpnify",
+    "url": "https://apkmody.com/apps/vpnify",
+    "wp_id": 23378,
+    "modified": "2026-12-01T01:51:12",
+    "title": "vpnify"
+  },
+  {
+    "slug": "thunder-vpn",
+    "url": "https://apkmody.com/apps/thunder-vpn",
+    "wp_id": 23382,
+    "modified": "2026-12-01T01:50:25",
+    "title": "Thunder VPN"
+  },
+  {
+    "slug": "instant-translate-on-screen",
+    "url": "https://apkmody.com/apps/instant-translate-on-screen",
+    "wp_id": 23400,
+    "modified": "2026-12-01T01:46:11",
+    "title": "Instant Translate On Screen"
+  },
+  {
+    "slug": "reminder-pro",
+    "url": "https://apkmody.com/apps/reminder-pro",
+    "wp_id": 23406,
+    "modified": "2026-12-01T01:45:33",
+    "title": "Reminder Pro"
+  },
+  {
+    "slug": "drivex-car-crash-simulator",
+    "url": "https://apkmody.com/games/drivex-car-crash-simulator",
+    "wp_id": 23407,
+    "modified": "2026-12-01T01:44:58",
+    "title": "DriveCSX Car Crash Simulator"
+  },
+  {
+    "slug": "weezer",
+    "url": "https://apkmody.com/apps/weezer",
+    "wp_id": 23409,
+    "modified": "2026-12-01T01:43:15",
+    "title": "Weezer"
+  },
+  {
+    "slug": "musify",
+    "url": "https://apkmody.com/apps/musify",
+    "wp_id": 23439,
+    "modified": "2026-12-01T01:41:44",
+    "title": "Musify"
+  },
+  {
+    "slug": "naruto-ultimate-ninja-storm",
+    "url": "https://apkmody.com/games/naruto-ultimate-ninja-storm",
+    "wp_id": 23457,
+    "modified": "2026-12-01T01:40:51",
+    "title": "NARUTO: Ultimate Ninja STORM"
+  },
+  {
+    "slug": "square-home",
+    "url": "https://apkmody.com/apps/square-home",
+    "wp_id": 23464,
+    "modified": "2026-12-01T01:37:05",
+    "title": "Square Home"
+  },
+  {
+    "slug": "lplayer",
+    "url": "https://apkmody.com/apps/lplayer",
+    "wp_id": 23476,
+    "modified": "2026-12-01T01:35:56",
+    "title": "lPlayer"
+  },
+  {
+    "slug": "carrom-pool-disc-game",
+    "url": "https://apkmody.com/games/carrom-pool-disc-game",
+    "wp_id": 23477,
+    "modified": "2026-12-01T01:34:58",
+    "title": "Carrom Pool: Disc Game"
+  },
+  {
+    "slug": "boom",
+    "url": "https://apkmody.com/apps/boom",
+    "wp_id": 23481,
+    "modified": "2026-12-01T01:34:22",
+    "title": "BOOM"
+  },
+  {
+    "slug": "stop-motion-studio-pro",
+    "url": "https://apkmody.com/apps/stop-motion-studio-pro",
+    "wp_id": 23488,
+    "modified": "2026-12-01T01:33:39",
+    "title": "Stop Motion Studio Pro"
+  },
+  {
+    "slug": "doraemon-dorayaki-shop-story",
+    "url": "https://apkmody.com/games/doraemon-dorayaki-shop-story",
+    "wp_id": 23494,
+    "modified": "2026-12-01T01:33:00",
+    "title": "Doraemon Dorayaki Shop Story"
+  },
+  {
+    "slug": "microphone-blocker-guard",
+    "url": "https://apkmody.com/apps/microphone-blocker-guard",
+    "wp_id": 23498,
+    "modified": "2026-12-01T01:32:14",
+    "title": "Microphone Blocker &amp; Guard"
+  },
+  {
+    "slug": "soccer-star-top-leagues-25",
+    "url": "https://apkmody.com/games/soccer-star-top-leagues-25",
+    "wp_id": 23507,
+    "modified": "2026-12-01T01:31:33",
+    "title": "Soccer Star Top Leagues 25"
+  },
+  {
+    "slug": "arcana-blade",
+    "url": "https://apkmody.com/games/arcana-blade",
+    "wp_id": 23512,
+    "modified": "2026-12-01T01:30:44",
+    "title": "Arcana Blade"
+  },
+  {
+    "slug": "sunless-city",
+    "url": "https://apkmody.com/games/sunless-city",
+    "wp_id": 23525,
+    "modified": "2026-12-01T01:24:56",
+    "title": "Sunless City"
+  },
+  {
+    "slug": "horizon-driving-simulator",
+    "url": "https://apkmody.com/games/horizon-driving-simulator",
+    "wp_id": 23533,
+    "modified": "2026-12-01T01:24:22",
+    "title": "Horizon Driving Simulator"
+  },
+  {
+    "slug": "medisafe",
+    "url": "https://apkmody.com/apps/medisafe",
+    "wp_id": 23539,
+    "modified": "2026-12-01T01:23:35",
+    "title": "Medisafe"
+  },
+  {
+    "slug": "nexo",
+    "url": "https://apkmody.com/apps/nexo",
+    "wp_id": 23542,
+    "modified": "2026-12-01T01:22:50",
+    "title": "Nexo"
+  },
+  {
+    "slug": "brochure-maker",
+    "url": "https://apkmody.com/apps/brochure-maker",
+    "wp_id": 23545,
+    "modified": "2026-12-01T01:22:11",
+    "title": "Brochure Maker"
+  },
+  {
+    "slug": "truck-simulator-europe",
+    "url": "https://apkmody.com/games/truck-simulator-europe",
+    "wp_id": 23567,
+    "modified": "2026-12-01T01:17:27",
+    "title": "Truck Simulator : Europe"
+  },
+  {
+    "slug": "gps-status-toolbox",
+    "url": "https://apkmody.com/apps/gps-status-toolbox",
+    "wp_id": 23573,
+    "modified": "2026-12-01T01:16:48",
+    "title": "GPS Status &amp; Toolbox"
+  },
+  {
+    "slug": "supernds-pro",
+    "url": "https://apkmody.com/apps/supernds-pro",
+    "wp_id": 23577,
+    "modified": "2026-12-01T01:16:13",
+    "title": "SuperNDS Pro"
+  },
+  {
+    "slug": "mob-rush",
+    "url": "https://apkmody.com/games/mob-rush",
+    "wp_id": 24706,
+    "modified": "2026-12-01T01:15:20",
+    "title": "MOB RUSH"
+  },
+  {
+    "slug": "document-scanner",
+    "url": "https://apkmody.com/apps/document-scanner",
+    "wp_id": 23583,
+    "modified": "2026-12-01T01:14:45",
+    "title": "Document Scanner"
+  },
+  {
+    "slug": "choice-of-life-wild-islands",
+    "url": "https://apkmody.com/games/choice-of-life-wild-islands",
+    "wp_id": 23588,
+    "modified": "2026-12-01T01:14:12",
+    "title": "Choice of Life: Wild Islands"
+  },
+  {
+    "slug": "daylio-journal",
+    "url": "https://apkmody.com/apps/daylio-journal",
+    "wp_id": 23554,
+    "modified": "2026-12-01T01:13:27",
+    "title": "Daylio Journal"
+  },
+  {
+    "slug": "rubiks-match-3",
+    "url": "https://apkmody.com/games/rubiks-match-3",
+    "wp_id": 23561,
+    "modified": "2026-12-01T01:12:53",
+    "title": "Rubik&#8217;s Match 3"
+  },
+  {
+    "slug": "mad-skills-bmx-2",
+    "url": "https://apkmody.com/games/mad-skills-bmx-2",
+    "wp_id": 23558,
+    "modified": "2026-12-01T01:12:12",
+    "title": "Mad Skills BMX 2"
+  },
+  {
+    "slug": "animal-quest-idle-rpg",
+    "url": "https://apkmody.com/games/animal-quest-idle-rpg",
+    "wp_id": 23603,
+    "modified": "2026-12-01T01:11:26",
+    "title": "Animal Quest: Idle RPG"
+  },
+  {
+    "slug": "zombie-state",
+    "url": "https://apkmody.com/games/zombie-state",
+    "wp_id": 23622,
+    "modified": "2026-11-30T18:13:26",
+    "title": "Zombie State"
+  },
+  {
+    "slug": "satisroom",
+    "url": "https://apkmody.com/games/satisroom",
+    "wp_id": 23627,
+    "modified": "2026-11-30T18:11:28",
+    "title": "Satisroom"
+  },
+  {
+    "slug": "password-safe-and-manager",
+    "url": "https://apkmody.com/apps/password-safe-and-manager",
+    "wp_id": 23632,
+    "modified": "2026-11-30T18:10:49",
+    "title": "Password Safe and Manager"
+  },
+  {
+    "slug": "car-company-tycoon",
+    "url": "https://apkmody.com/games/car-company-tycoon",
+    "wp_id": 23652,
+    "modified": "2026-11-30T18:10:00",
+    "title": "Car Company Tycoon"
+  },
+  {
+    "slug": "bsplayer-pro",
+    "url": "https://apkmody.com/apps/bsplayer-pro",
+    "wp_id": 23661,
+    "modified": "2026-11-30T18:09:24",
+    "title": "BSPlayer Pro"
+  },
+  {
+    "slug": "kafkas-metamorphosis",
+    "url": "https://apkmody.com/games/kafkas-metamorphosis",
+    "wp_id": 23686,
+    "modified": "2026-11-30T18:08:48",
+    "title": "Kafka&#8217;s Metamorphosis"
+  },
+  {
+    "slug": "count-masters",
+    "url": "https://apkmody.com/games/count-masters",
+    "wp_id": 23695,
+    "modified": "2026-11-30T18:07:57",
+    "title": "Count Masters"
+  },
+  {
+    "slug": "echoes-of-eternity",
+    "url": "https://apkmody.com/games/echoes-of-eternity",
+    "wp_id": 23700,
+    "modified": "2026-11-30T18:07:01",
+    "title": "Echoes of Eternity"
+  },
+  {
+    "slug": "nightfall-kingdom-frontier-td",
+    "url": "https://apkmody.com/games/nightfall-kingdom-frontier-td",
+    "wp_id": 23731,
+    "modified": "2026-11-30T18:06:18",
+    "title": "Nightfall: Kingdom Frontier TD"
+  },
+  {
+    "slug": "tiny-cafe",
+    "url": "https://apkmody.com/games/tiny-cafe",
+    "wp_id": 23752,
+    "modified": "2026-11-30T18:05:29",
+    "title": "Tiny Cafe"
+  },
+  {
+    "slug": "designer-city-3",
+    "url": "https://apkmody.com/games/designer-city-3",
+    "wp_id": 23766,
+    "modified": "2026-11-30T17:58:31",
+    "title": "Designer City 3"
+  },
+  {
+    "slug": "icook-2",
+    "url": "https://apkmody.com/apps/icook-2",
+    "wp_id": 23786,
+    "modified": "2026-11-30T17:57:43",
+    "title": "iCook"
+  },
+  {
+    "slug": "smoq-games-25",
+    "url": "https://apkmody.com/games/smoq-games-25",
+    "wp_id": 23797,
+    "modified": "2026-11-30T17:57:05",
+    "title": "Smoq Games 25"
+  },
+  {
+    "slug": "ultrasurf-vpn",
+    "url": "https://apkmody.com/apps/ultrasurf-vpn",
+    "wp_id": 23801,
+    "modified": "2026-11-30T17:56:32",
+    "title": "Ultrasurf VPN"
+  },
+  {
+    "slug": "game-of-sky",
+    "url": "https://apkmody.com/games/game-of-sky",
+    "wp_id": 23791,
+    "modified": "2026-11-30T17:55:59",
+    "title": "Game of Sky"
+  },
+  {
+    "slug": "ninja-warrior",
+    "url": "https://apkmody.com/games/ninja-warrior",
+    "wp_id": 23810,
+    "modified": "2026-11-30T17:55:22",
+    "title": "Ninja Warrior"
+  },
+  {
+    "slug": "gladiator-manager",
+    "url": "https://apkmody.com/games/gladiator-manager",
+    "wp_id": 23827,
+    "modified": "2026-11-30T17:54:46",
+    "title": "Gladiator Manager"
+  },
+  {
     "slug": "9gag",
     "url": "https://apkmody.com/apps/9gag",
     "wp_id": 3809,
@@ -994,18 +1526,18 @@
     "title": "Spotify"
   },
   {
-    "slug": "vpn-lat",
-    "url": "https://apkmody.com/apps/vpn-lat",
-    "wp_id": 24675,
-    "modified": "2026-11-29T00:59:49",
-    "title": "VPN.lat"
-  },
-  {
     "slug": "traffic-racer-russian-village",
     "url": "https://apkmody.com/games/traffic-racer-russian-village",
     "wp_id": 24924,
     "modified": "2026-11-29T00:59:49",
     "title": "Traffic Racer Russian Village"
+  },
+  {
+    "slug": "vpn-lat",
+    "url": "https://apkmody.com/apps/vpn-lat",
+    "wp_id": 24675,
+    "modified": "2026-11-29T00:59:49",
+    "title": "VPN.lat"
   },
   {
     "slug": "podcast-addict",
@@ -1141,25 +1673,11 @@
     "title": "Scoopz"
   },
   {
-    "slug": "gps-status-toolbox",
-    "url": "https://apkmody.com/apps/gps-status-toolbox",
-    "wp_id": 23573,
-    "modified": "2026-11-29T00:54:25",
-    "title": "GPS Status &amp; Toolbox"
-  },
-  {
     "slug": "insectarium-alternative-march",
     "url": "https://apkmody.com/games/insectarium-alternative-march",
     "wp_id": 24958,
     "modified": "2026-11-29T00:53:22",
     "title": "INSECTARIUM ALTERNATIVE MARCH"
-  },
-  {
-    "slug": "always-on-display-xpath",
-    "url": "https://apkmody.com/apps/always-on-display-xpath",
-    "wp_id": 119182,
-    "modified": "2026-11-29T00:52:39",
-    "title": "Always on Display XPath"
   },
   {
     "slug": "sentinels-of-the-multiverse",
@@ -3703,6 +4221,13 @@
     "title": "Lucky Offense"
   },
   {
+    "slug": "be-brave-barb",
+    "url": "https://apkmody.com/games/be-brave-barb",
+    "wp_id": 27430,
+    "modified": "2026-11-22T22:26:44",
+    "title": "Be Brave, Barb"
+  },
+  {
     "slug": "vanlife-simulator",
     "url": "https://apkmody.com/games/vanlife-simulator",
     "wp_id": 27417,
@@ -3897,13 +4422,6 @@
     "wp_id": 27533,
     "modified": "2026-11-22T22:00:33",
     "title": "Survival Island: EVO 2 PRO"
-  },
-  {
-    "slug": "sarada-training-the-last-war",
-    "url": "https://apkmody.com/games/sarada-training-the-last-war",
-    "wp_id": 27757,
-    "modified": "2026-11-22T21:33:24",
-    "title": "Sarada Training: The Last War"
   },
   {
     "slug": "simple-sandbox-2",
@@ -4655,13 +5173,6 @@
     "title": "Paranormal Territory 2"
   },
   {
-    "slug": "castle",
-    "url": "https://apkmody.com/apps/castle",
-    "wp_id": 28564,
-    "modified": "2026-11-22T17:52:52",
-    "title": "Castle"
-  },
-  {
     "slug": "garage-bad-dream-adventure",
     "url": "https://apkmody.com/games/garage-bad-dream-adventure",
     "wp_id": 28555,
@@ -4746,20 +5257,6 @@
     "title": "Psiphon Pro"
   },
   {
-    "slug": "shazam",
-    "url": "https://apkmody.com/apps/shazam",
-    "wp_id": 4514,
-    "modified": "2026-11-22T11:26:46",
-    "title": "Shazam"
-  },
-  {
-    "slug": "stellio-music-and-mp3-player",
-    "url": "https://apkmody.com/apps/stellio-music-and-mp3-player",
-    "wp_id": 121926,
-    "modified": "2026-11-22T11:22:00",
-    "title": "Stellio &#8211; Music and mp3 Player"
-  },
-  {
     "slug": "moviebase",
     "url": "https://apkmody.com/apps/moviebase",
     "wp_id": 5523,
@@ -4816,13 +5313,6 @@
     "title": "Grammar Check by AI Writing"
   },
   {
-    "slug": "telegram",
-    "url": "https://apkmody.com/apps/telegram",
-    "wp_id": 1014,
-    "modified": "2026-11-22T11:15:26",
-    "title": "Telegram"
-  },
-  {
     "slug": "calorie-counter-by-fatsecret",
     "url": "https://apkmody.com/apps/calorie-counter-by-fatsecret",
     "wp_id": 119728,
@@ -4835,13 +5325,6 @@
     "wp_id": 15060,
     "modified": "2026-11-22T11:13:04",
     "title": "Simply Piano"
-  },
-  {
-    "slug": "terabox",
-    "url": "https://apkmody.com/apps/terabox",
-    "wp_id": 10930,
-    "modified": "2026-11-22T11:11:50",
-    "title": "TeraBox"
   },
   {
     "slug": "beautyplus",
@@ -6972,13 +7455,6 @@
     "title": "Clipboard CopyPaster Pro"
   },
   {
-    "slug": "square-home",
-    "url": "https://apkmody.com/apps/square-home",
-    "wp_id": 23464,
-    "modified": "2026-11-19T16:03:34",
-    "title": "Square Home"
-  },
-  {
     "slug": "wifi-analyzer",
     "url": "https://apkmody.com/apps/wifi-analyzer",
     "wp_id": 17647,
@@ -7033,13 +7509,6 @@
     "wp_id": 18275,
     "modified": "2026-11-19T15:55:37",
     "title": "Pacer Pedometer"
-  },
-  {
-    "slug": "mobile-scanner-app-scan-pdf",
-    "url": "https://apkmody.com/apps/mobile-scanner-app-scan-pdf",
-    "wp_id": 123202,
-    "modified": "2026-11-19T15:54:48",
-    "title": "Mobile Scanner App &#8211; Scan PDF"
   },
   {
     "slug": "easycut",
@@ -9933,6 +10402,13 @@
     "title": "Cat Quest III"
   },
   {
+    "slug": "gada-electronics-business-inc",
+    "url": "https://apkmody.com/games/gada-electronics-business-inc",
+    "wp_id": 93350,
+    "modified": "2026-11-17T15:37:18",
+    "title": "Gada Electronics Business Inc"
+  },
+  {
     "slug": "mystic-pillars-x-kantara",
     "url": "https://apkmody.com/games/mystic-pillars-x-kantara",
     "wp_id": 93703,
@@ -10141,13 +10617,6 @@
     "wp_id": 97925,
     "modified": "2026-11-16T17:09:19",
     "title": "Hugo Troll Race 2: Rail Rush"
-  },
-  {
-    "slug": "clash-of-critters",
-    "url": "https://apkmody.com/games/clash-of-critters",
-    "wp_id": 98412,
-    "modified": "2026-11-16T17:08:52",
-    "title": "Clash of Critters"
   },
   {
     "slug": "ice-scream-6-friends-charlie",
@@ -10645,13 +11114,6 @@
     "wp_id": 824,
     "modified": "2026-11-15T02:39:27",
     "title": "ES File Explorer"
-  },
-  {
-    "slug": "daylio-journal",
-    "url": "https://apkmody.com/apps/daylio-journal",
-    "wp_id": 23554,
-    "modified": "2026-11-15T02:38:49",
-    "title": "Daylio Journal"
   },
   {
     "slug": "edjing-mix",
@@ -11599,13 +12061,6 @@
     "title": "Always On: Edge Music Lighting"
   },
   {
-    "slug": "instant-translate-on-screen",
-    "url": "https://apkmody.com/apps/instant-translate-on-screen",
-    "wp_id": 23400,
-    "modified": "2026-11-13T15:21:42",
-    "title": "Instant Translate On Screen"
-  },
-  {
     "slug": "anime-high-school-girl-life-3d",
     "url": "https://apkmody.com/games/anime-high-school-girl-life-3d",
     "wp_id": 3818,
@@ -12523,13 +12978,6 @@
     "title": "Shadow Fight 2"
   },
   {
-    "slug": "duolingo",
-    "url": "https://apkmody.com/apps/duolingo",
-    "wp_id": 622,
-    "modified": "2026-11-11T16:45:06",
-    "title": "Duolingo"
-  },
-  {
     "slug": "quest-hunter",
     "url": "https://apkmody.com/games/quest-hunter",
     "wp_id": 2902,
@@ -12717,13 +13165,6 @@
     "wp_id": 2752,
     "modified": "2026-11-11T16:23:27",
     "title": "SnackVideo"
-  },
-  {
-    "slug": "textra-sms",
-    "url": "https://apkmody.com/apps/textra-sms",
-    "wp_id": 2683,
-    "modified": "2026-11-10T18:51:31",
-    "title": "Textra SMS"
   },
   {
     "slug": "gbwhatsapp",
@@ -12976,13 +13417,6 @@
     "wp_id": 9724,
     "modified": "2026-11-10T16:10:29",
     "title": "Ventusky"
-  },
-  {
-    "slug": "snaptube",
-    "url": "https://apkmody.com/apps/snaptube",
-    "wp_id": 543,
-    "modified": "2026-11-10T16:09:56",
-    "title": "Snaptube"
   },
   {
     "slug": "dungeon-and-gravestone",
@@ -14007,13 +14441,6 @@
     "title": "Motionleap"
   },
   {
-    "slug": "adobe-lightroom",
-    "url": "https://apkmody.com/apps/adobe-lightroom",
-    "wp_id": 1546,
-    "modified": "2026-11-07T18:53:32",
-    "title": "Adobe Lightroom"
-  },
-  {
     "slug": "gfx-tool-pro-for-bgmi-pubg",
     "url": "https://apkmody.com/apps/gfx-tool-pro-for-bgmi-pubg",
     "wp_id": 1554,
@@ -14854,13 +15281,6 @@
     "title": "ZEDGE"
   },
   {
-    "slug": "youtube-music",
-    "url": "https://apkmody.com/apps/youtube-music",
-    "wp_id": 717,
-    "modified": "2026-11-05T18:17:33",
-    "title": "YouTube Music"
-  },
-  {
     "slug": "instagram",
     "url": "https://apkmody.com/apps/instagram",
     "wp_id": 704,
@@ -15015,25 +15435,11 @@
     "title": "JioHotstar"
   },
   {
-    "slug": "truecaller-2",
-    "url": "https://apkmody.com/apps/truecaller-2",
-    "wp_id": 628,
-    "modified": "2026-11-05T00:25:01",
-    "title": "TrueCaller"
-  },
-  {
     "slug": "hulu",
     "url": "https://apkmody.com/apps/hulu",
     "wp_id": 609,
     "modified": "2026-11-05T00:22:28",
     "title": "Hulu"
-  },
-  {
-    "slug": "inshot-pro",
-    "url": "https://apkmody.com/apps/inshot-pro",
-    "wp_id": 584,
-    "modified": "2026-11-05T00:05:59",
-    "title": "InShot"
   },
   {
     "slug": "asphalt-8-airborne",
@@ -15071,25 +15477,11 @@
     "title": "TikTok"
   },
   {
-    "slug": "smart-launcher-6",
-    "url": "https://apkmody.com/apps/smart-launcher-6",
-    "wp_id": 9733,
-    "modified": "2026-11-04T23:37:10",
-    "title": "Smart Launcher 6"
-  },
-  {
     "slug": "audiolab",
     "url": "https://apkmody.com/apps/audiolab",
     "wp_id": 16913,
     "modified": "2026-11-04T23:36:24",
     "title": "AudioLab"
-  },
-  {
-    "slug": "picsart",
-    "url": "https://apkmody.com/apps/picsart",
-    "wp_id": 490,
-    "modified": "2026-11-04T23:31:46",
-    "title": "Picsart"
   },
   {
     "slug": "strava",
@@ -15393,13 +15785,6 @@
     "title": "drupe"
   },
   {
-    "slug": "lingodeer",
-    "url": "https://apkmody.com/apps/lingodeer",
-    "wp_id": 11698,
-    "modified": "2026-11-01T21:34:44",
-    "title": "LingoDeer"
-  },
-  {
     "slug": "imdb",
     "url": "https://apkmody.com/apps/imdb",
     "wp_id": 6077,
@@ -15559,13 +15944,6 @@
     "wp_id": 7149,
     "modified": "2026-10-28T18:58:41",
     "title": "Eatventure"
-  },
-  {
-    "slug": "ninja-warrior",
-    "url": "https://apkmody.com/games/ninja-warrior",
-    "wp_id": 23810,
-    "modified": "2026-10-19T15:40:23",
-    "title": "Ninja Warrior"
   },
   {
     "slug": "nextbots-in-backrooms-sandbox",
@@ -15904,13 +16282,6 @@
     "title": "Don&#8217;t Starve Together"
   },
   {
-    "slug": "naruto-ultimate-ninja-storm",
-    "url": "https://apkmody.com/games/naruto-ultimate-ninja-storm",
-    "wp_id": 23457,
-    "modified": "2026-10-09T15:49:56",
-    "title": "NARUTO: Ultimate Ninja STORM"
-  },
-  {
     "slug": "flixplayer",
     "url": "https://apkmody.com/apps/flixplayer",
     "wp_id": 123307,
@@ -16184,13 +16555,6 @@
     "title": "AnyTracker &#8211; track anything!"
   },
   {
-    "slug": "vpnify",
-    "url": "https://apkmody.com/apps/vpnify",
-    "wp_id": 23378,
-    "modified": "2026-10-03T17:28:27",
-    "title": "vpnify"
-  },
-  {
     "slug": "timemark-photo-proof",
     "url": "https://apkmody.com/apps/timemark-photo-proof",
     "wp_id": 119034,
@@ -16406,13 +16770,6 @@
     "wp_id": 19114,
     "modified": "2026-10-01T18:31:08",
     "title": "Snake Clash!"
-  },
-  {
-    "slug": "librera-pro-book-reader",
-    "url": "https://apkmody.com/apps/librera-pro-book-reader",
-    "wp_id": 120859,
-    "modified": "2026-10-01T18:23:35",
-    "title": "Librera PRO &#8211; Book Reader"
   },
   {
     "slug": "idle-lumber-empire",
@@ -16870,6 +17227,13 @@
     "title": "Talksy: Communication Skills"
   },
   {
+    "slug": "fonts-keyboard-themes-emoji",
+    "url": "https://apkmody.com/apps/fonts-keyboard-themes-emoji",
+    "wp_id": 122671,
+    "modified": "2026-09-28T23:21:18",
+    "title": "Fonts Keyboard Themes &#038; Emoji"
+  },
+  {
     "slug": "learn-spanish-with-ai-amigo",
     "url": "https://apkmody.com/apps/learn-spanish-with-ai-amigo",
     "wp_id": 122673,
@@ -17099,6 +17463,13 @@
     "wp_id": 122550,
     "modified": "2026-09-27T23:31:08",
     "title": "ihancer &#8211; AI image enhancer"
+  },
+  {
+    "slug": "netmonitor-5g-cell-wifi",
+    "url": "https://apkmody.com/apps/netmonitor-5g-cell-wifi",
+    "wp_id": 121822,
+    "modified": "2026-09-27T23:30:53",
+    "title": "Netmonitor: 5G, Cell &#038; WiFi"
   },
   {
     "slug": "anime-drawing-manga-lesson",
@@ -18151,13 +18522,6 @@
     "title": "Airport Simulator"
   },
   {
-    "slug": "acr-phone",
-    "url": "https://apkmody.com/apps/acr-phone",
-    "wp_id": 17357,
-    "modified": "2026-09-24T23:31:02",
-    "title": "ACR Phone"
-  },
-  {
     "slug": "habitify",
     "url": "https://apkmody.com/apps/habitify",
     "wp_id": 17362,
@@ -18541,13 +18905,6 @@
     "wp_id": 13592,
     "modified": "2026-09-24T14:34:59",
     "title": "UVX Player Pro"
-  },
-  {
-    "slug": "ultrasurf-vpn",
-    "url": "https://apkmody.com/apps/ultrasurf-vpn",
-    "wp_id": 23801,
-    "modified": "2026-09-24T14:33:30",
-    "title": "Ultrasurf VPN"
   },
   {
     "slug": "todaii-learn-japanese-n5-n1",
@@ -19304,13 +19661,6 @@
     "wp_id": 121414,
     "modified": "2026-09-23T17:42:15",
     "title": "FlickReels &#8211; AI Story &#038; Drama"
-  },
-  {
-    "slug": "face-over-ai-face-swap",
-    "url": "https://apkmody.com/apps/face-over-ai-face-swap",
-    "wp_id": 118335,
-    "modified": "2026-09-23T17:40:53",
-    "title": "Face Over: AI Face Swap"
   },
   {
     "slug": "carx-highway-racing",
@@ -20405,13 +20755,6 @@
     "title": "Peggle Blast"
   },
   {
-    "slug": "castlevania-sotn",
-    "url": "https://apkmody.com/games/castlevania-sotn",
-    "wp_id": 15693,
-    "modified": "2026-09-21T23:46:21",
-    "title": "Castlevania: SotN"
-  },
-  {
     "slug": "tangled-snakes",
     "url": "https://apkmody.com/games/tangled-snakes",
     "wp_id": 15725,
@@ -20648,13 +20991,6 @@
     "wp_id": 121467,
     "modified": "2026-09-21T22:57:08",
     "title": "Shaving Sherpa"
-  },
-  {
-    "slug": "mad-skills-bmx-2",
-    "url": "https://apkmody.com/games/mad-skills-bmx-2",
-    "wp_id": 23558,
-    "modified": "2026-09-21T13:41:19",
-    "title": "Mad Skills BMX 2"
   },
   {
     "slug": "brotato-premium",
@@ -22120,6 +22456,13 @@
     "title": "Candleman"
   },
   {
+    "slug": "gate-of-abyss",
+    "url": "https://apkmody.com/games/gate-of-abyss",
+    "wp_id": 14385,
+    "modified": "2026-09-18T22:04:16",
+    "title": "Gate of Abyss"
+  },
+  {
     "slug": "souls",
     "url": "https://apkmody.com/games/souls",
     "wp_id": 14392,
@@ -23128,6 +23471,13 @@
     "title": "AZNANA"
   },
   {
+    "slug": "life-crush-story",
+    "url": "https://apkmody.com/games/life-crush-story",
+    "wp_id": 14617,
+    "modified": "2026-09-17T22:16:43",
+    "title": "Life Crush Story"
+  },
+  {
     "slug": "goodreads-book-tracker-more",
     "url": "https://apkmody.com/apps/goodreads-book-tracker-more",
     "wp_id": 120721,
@@ -23870,18 +24220,18 @@
     "title": "AccuWeather"
   },
   {
-    "slug": "carta-4d",
-    "url": "https://apkmody.com/games/carta-4d",
-    "wp_id": 120389,
-    "modified": "2026-09-16T16:48:10",
-    "title": "Carta 4D"
-  },
-  {
     "slug": "mrlucky88",
     "url": "https://apkmody.com/games/mrlucky88",
     "wp_id": 120387,
     "modified": "2026-09-16T16:48:10",
     "title": "Mrlucky88"
+  },
+  {
+    "slug": "carta-4d",
+    "url": "https://apkmody.com/games/carta-4d",
+    "wp_id": 120389,
+    "modified": "2026-09-16T16:48:10",
+    "title": "Carta 4D"
   },
   {
     "slug": "crown99",
@@ -25214,139 +25564,6 @@
     "title": "Candy Crush Saga"
   },
   {
-    "slug": "game-of-sky",
-    "url": "https://apkmody.com/games/game-of-sky",
-    "wp_id": 23791,
-    "modified": "2026-09-13T22:44:10",
-    "title": "Game of Sky"
-  },
-  {
-    "slug": "gladiator-manager",
-    "url": "https://apkmody.com/games/gladiator-manager",
-    "wp_id": 23827,
-    "modified": "2026-09-13T22:43:14",
-    "title": "Gladiator Manager"
-  },
-  {
-    "slug": "nightfall-kingdom-frontier-td",
-    "url": "https://apkmody.com/games/nightfall-kingdom-frontier-td",
-    "wp_id": 23731,
-    "modified": "2026-09-13T22:36:41",
-    "title": "Nightfall: Kingdom Frontier TD"
-  },
-  {
-    "slug": "tiny-cafe",
-    "url": "https://apkmody.com/games/tiny-cafe",
-    "wp_id": 23752,
-    "modified": "2026-09-13T22:32:34",
-    "title": "Tiny Cafe"
-  },
-  {
-    "slug": "designer-city-3",
-    "url": "https://apkmody.com/games/designer-city-3",
-    "wp_id": 23766,
-    "modified": "2026-09-13T22:29:56",
-    "title": "Designer City 3"
-  },
-  {
-    "slug": "car-company-tycoon",
-    "url": "https://apkmody.com/games/car-company-tycoon",
-    "wp_id": 23652,
-    "modified": "2026-09-13T22:28:03",
-    "title": "Car Company Tycoon"
-  },
-  {
-    "slug": "bsplayer-pro",
-    "url": "https://apkmody.com/apps/bsplayer-pro",
-    "wp_id": 23661,
-    "modified": "2026-09-13T22:27:05",
-    "title": "BSPlayer Pro"
-  },
-  {
-    "slug": "kafkas-metamorphosis",
-    "url": "https://apkmody.com/games/kafkas-metamorphosis",
-    "wp_id": 23686,
-    "modified": "2026-09-13T22:23:19",
-    "title": "Kafka&#8217;s Metamorphosis"
-  },
-  {
-    "slug": "mob-rush",
-    "url": "https://apkmody.com/games/mob-rush",
-    "wp_id": 24706,
-    "modified": "2026-09-13T22:21:43",
-    "title": "MOB RUSH"
-  },
-  {
-    "slug": "choice-of-life-wild-islands",
-    "url": "https://apkmody.com/games/choice-of-life-wild-islands",
-    "wp_id": 23588,
-    "modified": "2026-09-13T22:20:50",
-    "title": "Choice of Life: Wild Islands"
-  },
-  {
-    "slug": "document-scanner",
-    "url": "https://apkmody.com/apps/document-scanner",
-    "wp_id": 23583,
-    "modified": "2026-09-13T22:20:14",
-    "title": "Document Scanner"
-  },
-  {
-    "slug": "animal-quest-idle-rpg",
-    "url": "https://apkmody.com/games/animal-quest-idle-rpg",
-    "wp_id": 23603,
-    "modified": "2026-09-13T22:19:21",
-    "title": "Animal Quest: Idle RPG"
-  },
-  {
-    "slug": "zombie-state",
-    "url": "https://apkmody.com/games/zombie-state",
-    "wp_id": 23622,
-    "modified": "2026-09-13T22:16:32",
-    "title": "Zombie State"
-  },
-  {
-    "slug": "horizon-driving-simulator",
-    "url": "https://apkmody.com/games/horizon-driving-simulator",
-    "wp_id": 23533,
-    "modified": "2026-09-13T22:15:06",
-    "title": "Horizon Driving Simulator"
-  },
-  {
-    "slug": "medisafe",
-    "url": "https://apkmody.com/apps/medisafe",
-    "wp_id": 23539,
-    "modified": "2026-09-13T22:14:03",
-    "title": "Medisafe"
-  },
-  {
-    "slug": "nexo",
-    "url": "https://apkmody.com/apps/nexo",
-    "wp_id": 23542,
-    "modified": "2026-09-13T22:13:30",
-    "title": "Nexo"
-  },
-  {
-    "slug": "brochure-maker",
-    "url": "https://apkmody.com/apps/brochure-maker",
-    "wp_id": 23545,
-    "modified": "2026-09-13T22:12:29",
-    "title": "Brochure Maker"
-  },
-  {
-    "slug": "lplayer",
-    "url": "https://apkmody.com/apps/lplayer",
-    "wp_id": 23476,
-    "modified": "2026-09-13T22:06:16",
-    "title": "lPlayer"
-  },
-  {
-    "slug": "thunder-vpn",
-    "url": "https://apkmody.com/apps/thunder-vpn",
-    "wp_id": 23382,
-    "modified": "2026-09-13T22:03:59",
-    "title": "Thunder VPN"
-  },
-  {
     "slug": "anti-virus-ai",
     "url": "https://apkmody.com/apps/anti-virus-ai",
     "wp_id": 23319,
@@ -25387,132 +25604,6 @@
     "wp_id": 23187,
     "modified": "2026-09-13T21:51:52",
     "title": "Baseball Star"
-  },
-  {
-    "slug": "rubiks-match-3",
-    "url": "https://apkmody.com/games/rubiks-match-3",
-    "wp_id": 23561,
-    "modified": "2026-09-13T00:01:38",
-    "title": "Rubik&#8217;s Match 3"
-  },
-  {
-    "slug": "carrom-pool-disc-game",
-    "url": "https://apkmody.com/games/carrom-pool-disc-game",
-    "wp_id": 23477,
-    "modified": "2026-09-12T23:59:06",
-    "title": "Carrom Pool: Disc Game"
-  },
-  {
-    "slug": "boom",
-    "url": "https://apkmody.com/apps/boom",
-    "wp_id": 23481,
-    "modified": "2026-09-12T23:58:22",
-    "title": "BOOM"
-  },
-  {
-    "slug": "stop-motion-studio-pro",
-    "url": "https://apkmody.com/apps/stop-motion-studio-pro",
-    "wp_id": 23488,
-    "modified": "2026-09-12T23:57:39",
-    "title": "Stop Motion Studio Pro"
-  },
-  {
-    "slug": "doraemon-dorayaki-shop-story",
-    "url": "https://apkmody.com/games/doraemon-dorayaki-shop-story",
-    "wp_id": 23494,
-    "modified": "2026-09-12T23:56:58",
-    "title": "Doraemon Dorayaki Shop Story"
-  },
-  {
-    "slug": "microphone-blocker-guard",
-    "url": "https://apkmody.com/apps/microphone-blocker-guard",
-    "wp_id": 23498,
-    "modified": "2026-09-12T23:56:13",
-    "title": "Microphone Blocker &amp; Guard"
-  },
-  {
-    "slug": "soccer-star-top-leagues-25",
-    "url": "https://apkmody.com/games/soccer-star-top-leagues-25",
-    "wp_id": 23507,
-    "modified": "2026-09-12T23:55:22",
-    "title": "Soccer Star Top Leagues 25"
-  },
-  {
-    "slug": "arcana-blade",
-    "url": "https://apkmody.com/games/arcana-blade",
-    "wp_id": 23512,
-    "modified": "2026-09-12T23:54:35",
-    "title": "Arcana Blade"
-  },
-  {
-    "slug": "reminder-pro",
-    "url": "https://apkmody.com/apps/reminder-pro",
-    "wp_id": 23406,
-    "modified": "2026-09-12T23:53:48",
-    "title": "Reminder Pro"
-  },
-  {
-    "slug": "weezer",
-    "url": "https://apkmody.com/apps/weezer",
-    "wp_id": 23409,
-    "modified": "2026-09-12T23:52:49",
-    "title": "Weezer"
-  },
-  {
-    "slug": "drivex-car-crash-simulator",
-    "url": "https://apkmody.com/games/drivex-car-crash-simulator",
-    "wp_id": 23407,
-    "modified": "2026-09-12T23:51:59",
-    "title": "DriveCSX Car Crash Simulator"
-  },
-  {
-    "slug": "musify",
-    "url": "https://apkmody.com/apps/musify",
-    "wp_id": 23439,
-    "modified": "2026-09-12T23:49:04",
-    "title": "Musify"
-  },
-  {
-    "slug": "super-dark-deception",
-    "url": "https://apkmody.com/games/super-dark-deception",
-    "wp_id": 23338,
-    "modified": "2026-09-12T23:45:21",
-    "title": "Super Dark Deception"
-  },
-  {
-    "slug": "water-tracker",
-    "url": "https://apkmody.com/apps/water-tracker",
-    "wp_id": 23342,
-    "modified": "2026-09-12T23:44:26",
-    "title": "Water Tracker: Hydro Coach PRO"
-  },
-  {
-    "slug": "face-me",
-    "url": "https://apkmody.com/apps/face-me",
-    "wp_id": 23345,
-    "modified": "2026-09-12T23:43:16",
-    "title": "Face Me"
-  },
-  {
-    "slug": "horizon-camera",
-    "url": "https://apkmody.com/apps/horizon-camera",
-    "wp_id": 23348,
-    "modified": "2026-09-12T23:42:19",
-    "title": "Horizon Camera"
-  },
-  {
-    "slug": "special-forces-group-3",
-    "url": "https://apkmody.com/games/special-forces-group-3",
-    "wp_id": 23361,
-    "modified": "2026-09-12T23:41:32",
-    "title": "Special Forces Group 3"
-  },
-  {
-    "slug": "project-decay",
-    "url": "https://apkmody.com/games/project-decay",
-    "wp_id": 23364,
-    "modified": "2026-09-12T23:40:34",
-    "title": "Project DECAY"
   },
   {
     "slug": "poly-bridge-3",
@@ -25674,6 +25765,13 @@
     "wp_id": 22576,
     "modified": "2026-09-12T18:07:00",
     "title": "Chord ai"
+  },
+  {
+    "slug": "logo-maker",
+    "url": "https://apkmody.com/apps/logo-maker",
+    "wp_id": 22594,
+    "modified": "2026-09-12T18:05:29",
+    "title": "Logo Maker"
   },
   {
     "slug": "file-manager",
@@ -26003,13 +26101,6 @@
     "wp_id": 118460,
     "modified": "2026-09-08T23:25:26",
     "title": "Sky Roller: Rainbow Skating"
-  },
-  {
-    "slug": "macrodroid-device-automation",
-    "url": "https://apkmody.com/apps/macrodroid-device-automation",
-    "wp_id": 118501,
-    "modified": "2026-09-08T23:23:47",
-    "title": "MacroDroid &#8211; Device Automation"
   },
   {
     "slug": "fancy-feats-the-jump-rope-app",
@@ -26838,13 +26929,6 @@
     "title": "Shoujo City 3D"
   },
   {
-    "slug": "count-masters",
-    "url": "https://apkmody.com/games/count-masters",
-    "wp_id": 23695,
-    "modified": "2026-07-28T11:32:04",
-    "title": "Count Masters"
-  },
-  {
     "slug": "taps-to-riches",
     "url": "https://apkmody.com/games/taps-to-riches",
     "wp_id": 20253,
@@ -26906,13 +26990,6 @@
     "wp_id": 5674,
     "modified": "2026-07-15T09:01:13",
     "title": "Magic Rampage"
-  },
-  {
-    "slug": "satisroom",
-    "url": "https://apkmody.com/games/satisroom",
-    "wp_id": 23627,
-    "modified": "2026-07-14T09:30:08",
-    "title": "Satisroom"
   },
   {
     "slug": "caucasus-parking",
@@ -27312,13 +27389,6 @@
     "wp_id": 13554,
     "modified": "2026-05-07T10:42:39",
     "title": "June&#8217;s Journey"
-  },
-  {
-    "slug": "vllo",
-    "url": "https://apkmody.com/apps/vllo",
-    "wp_id": 7341,
-    "modified": "2026-05-07T10:37:06",
-    "title": "VLLO"
   },
   {
     "slug": "easy-pose",
@@ -27874,13 +27944,6 @@
     "title": "Smurfs&#8217; Village"
   },
   {
-    "slug": "icook-2",
-    "url": "https://apkmody.com/apps/icook-2",
-    "wp_id": 23786,
-    "modified": "2026-05-01T10:32:43",
-    "title": "iCook"
-  },
-  {
     "slug": "bus-simulator-2023",
     "url": "https://apkmody.com/games/bus-simulator-2023",
     "wp_id": 8187,
@@ -28313,13 +28376,6 @@
     "wp_id": 9639,
     "modified": "2026-04-26T08:31:26",
     "title": "Speedify"
-  },
-  {
-    "slug": "password-safe-and-manager",
-    "url": "https://apkmody.com/apps/password-safe-and-manager",
-    "wp_id": 23632,
-    "modified": "2026-04-26T04:33:34",
-    "title": "Password Safe and Manager"
   },
   {
     "slug": "super-vpn-proxy",
@@ -28852,13 +28908,6 @@
     "wp_id": 23054,
     "modified": "2026-04-20T22:13:52",
     "title": "RingWall"
-  },
-  {
-    "slug": "easy-notes",
-    "url": "https://apkmody.com/apps/easy-notes",
-    "wp_id": 6473,
-    "modified": "2026-04-20T20:39:22",
-    "title": "Easy Notes"
   },
   {
     "slug": "pyramid-solitaire-saga",
@@ -30415,13 +30464,6 @@
     "title": "Endling Extinction is Forever"
   },
   {
-    "slug": "my-movie",
-    "url": "https://apkmody.com/apps/my-movie",
-    "wp_id": 13383,
-    "modified": "2026-02-27T20:15:55",
-    "title": "My Movie"
-  },
-  {
     "slug": "dungeon-survival",
     "url": "https://apkmody.com/games/dungeon-survival",
     "wp_id": 11830,
@@ -30651,13 +30693,6 @@
     "wp_id": 11230,
     "modified": "2026-02-05T03:35:32",
     "title": "Mimicry"
-  },
-  {
-    "slug": "truck-simulator-europe",
-    "url": "https://apkmody.com/games/truck-simulator-europe",
-    "wp_id": 23567,
-    "modified": "2026-02-04T20:55:21",
-    "title": "Truck Simulator : Europe"
   },
   {
     "slug": "talking-tom-time-rush",
@@ -31458,13 +31493,6 @@
     "title": "Hey Love Tim"
   },
   {
-    "slug": "echoes-of-eternity",
-    "url": "https://apkmody.com/games/echoes-of-eternity",
-    "wp_id": 23700,
-    "modified": "2025-11-24T13:16:46",
-    "title": "Echoes of Eternity"
-  },
-  {
     "slug": "construction-simulator-4",
     "url": "https://apkmody.com/games/construction-simulator-4",
     "wp_id": 20036,
@@ -31834,13 +31862,6 @@
     "wp_id": 12291,
     "modified": "2025-10-31T14:52:30",
     "title": "Where is He: Hide and Seek"
-  },
-  {
-    "slug": "sunless-city",
-    "url": "https://apkmody.com/games/sunless-city",
-    "wp_id": 23525,
-    "modified": "2025-10-31T11:04:45",
-    "title": "Sunless City"
   },
   {
     "slug": "matchday-football-manager-2023",
@@ -32648,13 +32669,6 @@
     "title": "Five Nights at Freddy&#8217;s: SL"
   },
   {
-    "slug": "smoq-games-25",
-    "url": "https://apkmody.com/games/smoq-games-25",
-    "wp_id": 23797,
-    "modified": "2025-08-19T00:30:57",
-    "title": "Smoq Games 25"
-  },
-  {
     "slug": "earn-to-die",
     "url": "https://apkmody.com/games/earn-to-die",
     "wp_id": 9518,
@@ -32933,13 +32947,6 @@
     "wp_id": 8508,
     "modified": "2025-06-04T17:38:20",
     "title": "Airship Knights"
-  },
-  {
-    "slug": "supernds-pro",
-    "url": "https://apkmody.com/apps/supernds-pro",
-    "wp_id": 23577,
-    "modified": "2025-06-02T16:33:33",
-    "title": "SuperNDS Pro"
   },
   {
     "slug": "age-of-dynasties-shogun",
