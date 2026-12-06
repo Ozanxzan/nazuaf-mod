@@ -1,5 +1,68 @@
 [
   {
+    "slug": "dynamicspot",
+    "url": "https://apkmody.com/apps/dynamicspot",
+    "wp_id": 13791,
+    "modified": "2026-12-06T12:43:36",
+    "title": "dynamicSpot"
+  },
+  {
+    "slug": "pinterest",
+    "url": "https://apkmody.com/apps/pinterest",
+    "wp_id": 25536,
+    "modified": "2026-12-06T12:30:24",
+    "title": "Pinterest"
+  },
+  {
+    "slug": "edge-mask",
+    "url": "https://apkmody.com/apps/edge-mask",
+    "wp_id": 6089,
+    "modified": "2026-12-06T12:30:13",
+    "title": "EDGE MASK"
+  },
+  {
+    "slug": "block-blast-adventure-master",
+    "url": "https://apkmody.com/games/block-blast-adventure-master",
+    "wp_id": 9043,
+    "modified": "2026-12-06T12:30:01",
+    "title": "Block Blast!"
+  },
+  {
+    "slug": "xodo-pdf",
+    "url": "https://apkmody.com/apps/xodo-pdf",
+    "wp_id": 20941,
+    "modified": "2026-12-06T12:26:56",
+    "title": "Xodo PDF"
+  },
+  {
+    "slug": "smart-launcher-6",
+    "url": "https://apkmody.com/apps/smart-launcher-6",
+    "wp_id": 9733,
+    "modified": "2026-12-06T12:26:20",
+    "title": "Smart Launcher 6"
+  },
+  {
+    "slug": "niagara-launcher",
+    "url": "https://apkmody.com/apps/niagara-launcher",
+    "wp_id": 16507,
+    "modified": "2026-12-06T12:25:46",
+    "title": "Niagara Launcher"
+  },
+  {
+    "slug": "digital-compass",
+    "url": "https://apkmody.com/apps/digital-compass",
+    "wp_id": 11800,
+    "modified": "2026-12-06T12:25:14",
+    "title": "Digital Compass"
+  },
+  {
+    "slug": "alarmy",
+    "url": "https://apkmody.com/apps/alarmy",
+    "wp_id": 10038,
+    "modified": "2026-12-06T12:24:43",
+    "title": "Alarmy"
+  },
+  {
     "slug": "node-video",
     "url": "https://apkmody.com/apps/node-video",
     "wp_id": 18248,
@@ -509,13 +572,6 @@
     "wp_id": 18619,
     "modified": "2026-12-05T14:14:19",
     "title": "Toca Kitchen"
-  },
-  {
-    "slug": "crimeradar-dispatch-alerts",
-    "url": "https://apkmody.com/apps/crimeradar-dispatch-alerts",
-    "wp_id": 120707,
-    "modified": "2026-12-05T14:13:45",
-    "title": "CrimeRadar: Dispatch Alerts"
   },
   {
     "slug": "kingdom-guard",
@@ -2604,13 +2660,6 @@
     "title": "imo"
   },
   {
-    "slug": "xodo-pdf",
-    "url": "https://apkmody.com/apps/xodo-pdf",
-    "wp_id": 20941,
-    "modified": "2026-12-03T14:18:55",
-    "title": "Xodo PDF"
-  },
-  {
     "slug": "bittorrent",
     "url": "https://apkmody.com/apps/bittorrent",
     "wp_id": 20964,
@@ -4627,13 +4676,6 @@
     "title": "Snaptube"
   },
   {
-    "slug": "smart-launcher-6",
-    "url": "https://apkmody.com/apps/smart-launcher-6",
-    "wp_id": 9733,
-    "modified": "2026-12-01T07:13:04",
-    "title": "Smart Launcher 6"
-  },
-  {
     "slug": "picsart",
     "url": "https://apkmody.com/apps/picsart",
     "wp_id": 490,
@@ -5964,13 +6006,6 @@
     "title": "Yoga &#038; Meditation | Gotta Yoga"
   },
   {
-    "slug": "block-blast-adventure-master",
-    "url": "https://apkmody.com/games/block-blast-adventure-master",
-    "wp_id": 9043,
-    "modified": "2026-11-29T01:04:38",
-    "title": "Block Blast!"
-  },
-  {
     "slug": "transformers-tactical-arena",
     "url": "https://apkmody.com/games/transformers-tactical-arena",
     "wp_id": 24752,
@@ -6886,13 +6921,6 @@
     "wp_id": 25552,
     "modified": "2026-11-27T02:14:47",
     "title": "Summoners War: Rush"
-  },
-  {
-    "slug": "pinterest",
-    "url": "https://apkmody.com/apps/pinterest",
-    "wp_id": 25536,
-    "modified": "2026-11-27T02:14:27",
-    "title": "Pinterest"
   },
   {
     "slug": "bubbu-mimmi-world",
@@ -13545,13 +13573,6 @@
     "title": "Lush Interactive Stories"
   },
   {
-    "slug": "dream-house-days",
-    "url": "https://apkmody.com/games/dream-house-days",
-    "wp_id": 64768,
-    "modified": "2026-11-17T19:20:24",
-    "title": "Dream House Days"
-  },
-  {
     "slug": "shadowborn",
     "url": "https://apkmody.com/games/shadowborn",
     "wp_id": 64760,
@@ -14824,6 +14845,13 @@
     "wp_id": 94895,
     "modified": "2026-11-16T17:23:41",
     "title": "Ice Scream 3"
+  },
+  {
+    "slug": "pc-creator-3",
+    "url": "https://apkmody.com/games/pc-creator-3",
+    "wp_id": 94504,
+    "modified": "2026-11-16T17:23:29",
+    "title": "PC Creator 3"
   },
   {
     "slug": "rise-race-the-future",
@@ -19124,13 +19152,6 @@
     "title": "Real Flight Simulator"
   },
   {
-    "slug": "dynamicspot",
-    "url": "https://apkmody.com/apps/dynamicspot",
-    "wp_id": 13791,
-    "modified": "2026-11-06T18:55:14",
-    "title": "dynamicSpot"
-  },
-  {
     "slug": "incardoc-pro-obd2",
     "url": "https://apkmody.com/apps/incardoc-pro-obd2",
     "wp_id": 119200,
@@ -19642,6 +19663,13 @@
     "title": "TikTok"
   },
   {
+    "slug": "audiolab",
+    "url": "https://apkmody.com/apps/audiolab",
+    "wp_id": 16913,
+    "modified": "2026-11-04T23:36:24",
+    "title": "AudioLab"
+  },
+  {
     "slug": "strava",
     "url": "https://apkmody.com/apps/strava",
     "wp_id": 10339,
@@ -19934,13 +19962,6 @@
     "wp_id": 118734,
     "modified": "2026-11-01T21:21:26",
     "title": "Elite Auto Brazil &#8211; Wheelie"
-  },
-  {
-    "slug": "niagara-launcher",
-    "url": "https://apkmody.com/apps/niagara-launcher",
-    "wp_id": 16507,
-    "modified": "2026-10-31T13:08:09",
-    "title": "Niagara Launcher"
   },
   {
     "slug": "city-island-6-building-life",
@@ -20741,6 +20762,13 @@
     "title": "Todoist: To Do List &#038; Calendar"
   },
   {
+    "slug": "idle-lumber-empire",
+    "url": "https://apkmody.com/games/idle-lumber-empire",
+    "wp_id": 118272,
+    "modified": "2026-10-01T18:21:22",
+    "title": "Idle Lumber Empire"
+  },
+  {
     "slug": "hyperlingua",
     "url": "https://apkmody.com/apps/hyperlingua",
     "wp_id": 120763,
@@ -21448,6 +21476,13 @@
     "title": "Super Ear &#8211; Improve Hearing"
   },
   {
+    "slug": "xp-hero",
+    "url": "https://apkmody.com/games/xp-hero",
+    "wp_id": 121875,
+    "modified": "2026-09-27T23:19:43",
+    "title": "XP Hero"
+  },
+  {
     "slug": "brainwaves-binaural-beats",
     "url": "https://apkmody.com/apps/brainwaves-binaural-beats",
     "wp_id": 121883,
@@ -21677,13 +21712,6 @@
     "wp_id": 122029,
     "modified": "2026-09-25T18:37:19",
     "title": "Impulse &#8211; Brain Training Games"
-  },
-  {
-    "slug": "orrin%e3%83%bbbudget-planner-app",
-    "url": "https://apkmody.com/apps/orrin%e3%83%bbbudget-planner-app",
-    "wp_id": 122034,
-    "modified": "2026-09-25T18:36:36",
-    "title": "Orrin・Budget Planner App"
   },
   {
     "slug": "we-are-warriors",
@@ -22587,13 +22615,6 @@
     "wp_id": 120708,
     "modified": "2026-09-24T14:07:09",
     "title": "Chessis: Chess Analysis"
-  },
-  {
-    "slug": "alarmy",
-    "url": "https://apkmody.com/apps/alarmy",
-    "wp_id": 10038,
-    "modified": "2026-09-24T13:47:08",
-    "title": "Alarmy"
   },
   {
     "slug": "west-escape",
@@ -24661,13 +24682,6 @@
     "title": "Devils &amp; Demons Premium"
   },
   {
-    "slug": "car-driver-4",
-    "url": "https://apkmody.com/games/car-driver-4",
-    "wp_id": 14779,
-    "modified": "2026-09-18T23:39:57",
-    "title": "Car Driver 4"
-  },
-  {
     "slug": "netguard",
     "url": "https://apkmody.com/apps/netguard",
     "wp_id": 14716,
@@ -25347,13 +25361,6 @@
     "title": "Merge Sweets"
   },
   {
-    "slug": "rebel-inc",
-    "url": "https://apkmody.com/games/rebel-inc",
-    "wp_id": 13709,
-    "modified": "2026-09-18T20:30:48",
-    "title": "Rebel Inc."
-  },
-  {
     "slug": "youtube-music-revanced",
     "url": "https://apkmody.com/apps/youtube-music-revanced",
     "wp_id": 13715,
@@ -25667,6 +25674,13 @@
     "wp_id": 120793,
     "modified": "2026-09-18T00:39:17",
     "title": "calimoto Motorcycle Navigation"
+  },
+  {
+    "slug": "police-simulator-car-patrol",
+    "url": "https://apkmody.com/games/police-simulator-car-patrol",
+    "wp_id": 120789,
+    "modified": "2026-09-18T00:32:18",
+    "title": "Police Simulator : Car Patrol"
   },
   {
     "slug": "manabox-mtg",
@@ -26136,6 +26150,13 @@
     "wp_id": 11489,
     "modified": "2026-09-16T23:17:01",
     "title": "Stock Car Racing"
+  },
+  {
+    "slug": "doll-dress-up",
+    "url": "https://apkmody.com/games/doll-dress-up",
+    "wp_id": 11499,
+    "modified": "2026-09-16T23:14:57",
+    "title": "Doll Dress Up"
   },
   {
     "slug": "energy-anti-stress-loops",
@@ -27781,6 +27802,13 @@
     "wp_id": 9901,
     "modified": "2026-09-14T22:16:04",
     "title": "Minion Masters"
+  },
+  {
+    "slug": "godaddy-studio",
+    "url": "https://apkmody.com/apps/godaddy-studio",
+    "wp_id": 9905,
+    "modified": "2026-09-14T22:15:42",
+    "title": "GoDaddy Studio"
   },
   {
     "slug": "fairy-tale-high",
@@ -29776,13 +29804,6 @@
     "wp_id": 9645,
     "modified": "2026-04-30T07:31:10",
     "title": "Game of Dice"
-  },
-  {
-    "slug": "digital-compass",
-    "url": "https://apkmody.com/apps/digital-compass",
-    "wp_id": 11800,
-    "modified": "2026-04-30T06:28:36",
-    "title": "Digital Compass"
   },
   {
     "slug": "disney-emoji-blitz-game",
@@ -33416,13 +33437,6 @@
     "wp_id": 5434,
     "modified": "2025-01-29T19:44:06",
     "title": "ReadEra Premium"
-  },
-  {
-    "slug": "edge-mask",
-    "url": "https://apkmody.com/apps/edge-mask",
-    "wp_id": 6089,
-    "modified": "2025-01-29T19:41:28",
-    "title": "EDGE MASK"
   },
   {
     "slug": "maybe-interactive-stories",
