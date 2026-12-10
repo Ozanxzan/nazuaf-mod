@@ -46,6 +46,9 @@ export async function buildSite(opts = {}) {
   // Placeholder ikon (dipakai kalau entri tidak punya ikon remote).
   const phSrc = join(ROOT, 'assets', 'icon-placeholder.svg');
   if (existsSync(phSrc)) copyFileSync(phSrc, join(outDir, 'assets', 'icon-placeholder.svg'));
+  // Favicon situs (isi persis favicon.svg blog nazuaf.com, disajikan sebagai /favicon.ico).
+  const favSrc = join(ROOT, 'assets', 'favicon.ico');
+  if (existsSync(favSrc)) copyFileSync(favSrc, join(outDir, 'favicon.ico'));
 
   // Halaman 1 tiap tab: 100 populer dulu (data/popular.json), halaman 2+
   // sisanya urut abjad. Urutan master `apps` (chunk + slugs.json) tetap
