@@ -1,34 +1,34 @@
 {
   "an1": {
-    "total": 4327,
-    "ok": 36002,
+    "total": 4330,
+    "ok": 37003,
     "fail": 0,
     "skipped_not_app": 130,
     "fallback_wp": 0,
-    "batches": 93,
-    "done": 36132,
-    "last_batch_at": "2026-12-12T02:22:40.078Z",
-    "refreshBucket": 2
+    "batches": 96,
+    "done": 37133,
+    "last_batch_at": "2026-12-13T01:04:35.012Z",
+    "refreshBucket": 3
   },
   "modyolo": {
     "total": 22998,
-    "ok": 35207,
+    "ok": 35550,
     "fail": 2,
     "skipped_not_app": 0,
     "fallback_wp": 0,
-    "batches": 89,
-    "done": 35209,
-    "last_batch_at": "2026-12-12T02:23:34.708Z"
+    "batches": 90,
+    "done": 35552,
+    "last_batch_at": "2026-12-13T01:05:18.590Z"
   },
   "apkmody": {
-    "total": 4915,
-    "ok": 12981,
+    "total": 4919,
+    "ok": 13084,
     "fail": 0,
     "skipped_not_app": 0,
-    "fallback_wp": 7365,
-    "batches": 51,
-    "done": 20346,
-    "last_batch_at": "2026-12-12T02:26:15.697Z",
+    "fallback_wp": 7415,
+    "batches": 52,
+    "done": 20499,
+    "last_batch_at": "2026-12-13T01:07:20.448Z",
     "note": "sampel 100 terbaru (fallback WP, tanpa versi/ukuran) — full scrape via translate proxy dilanjutkan setelah live"
   }
 }
