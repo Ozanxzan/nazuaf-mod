@@ -1,5 +1,26 @@
 [
   {
+    "slug": "terabox",
+    "url": "https://apkmody.com/apps/terabox",
+    "wp_id": 10930,
+    "modified": "2026-12-20T12:42:57",
+    "title": "TeraBox"
+  },
+  {
+    "slug": "nebula",
+    "url": "https://apkmody.com/apps/nebula",
+    "wp_id": 19131,
+    "modified": "2026-12-20T12:42:20",
+    "title": "Nebula"
+  },
+  {
+    "slug": "duolingo",
+    "url": "https://apkmody.com/apps/duolingo",
+    "wp_id": 622,
+    "modified": "2026-12-20T12:41:47",
+    "title": "Duolingo"
+  },
+  {
     "slug": "mivi",
     "url": "https://apkmody.com/apps/mivi",
     "wp_id": 10231,
@@ -469,6 +490,13 @@
     "title": "CoinGecko"
   },
   {
+    "slug": "ace-fighter",
+    "url": "https://apkmody.com/games/ace-fighter",
+    "wp_id": 10479,
+    "modified": "2026-12-20T00:49:10",
+    "title": "Ace Fighter"
+  },
+  {
     "slug": "fran-bow-chapter-2",
     "url": "https://apkmody.com/games/fran-bow-chapter-2",
     "wp_id": 10575,
@@ -614,13 +642,6 @@
     "wp_id": 10928,
     "modified": "2026-12-19T16:16:56",
     "title": "Avatars Saga"
-  },
-  {
-    "slug": "terabox",
-    "url": "https://apkmody.com/apps/terabox",
-    "wp_id": 10930,
-    "modified": "2026-12-19T16:16:35",
-    "title": "TeraBox"
   },
   {
     "slug": "cottage-garden",
@@ -1209,6 +1230,13 @@
     "wp_id": 11388,
     "modified": "2026-12-19T14:24:50",
     "title": "The House of Da Vinci"
+  },
+  {
+    "slug": "lilys-cafe",
+    "url": "https://apkmody.com/games/lilys-cafe",
+    "wp_id": 11398,
+    "modified": "2026-12-19T14:24:02",
+    "title": "Lily&#8217;s Café"
   },
   {
     "slug": "racing-limits",
@@ -2301,13 +2329,6 @@
     "wp_id": 11652,
     "modified": "2026-12-18T02:27:16",
     "title": "Replika"
-  },
-  {
-    "slug": "us-army-training-shooting-camp",
-    "url": "https://apkmody.com/games/us-army-training-shooting-camp",
-    "wp_id": 11649,
-    "modified": "2026-12-18T02:27:02",
-    "title": "US Army Training Shooting Camp"
   },
   {
     "slug": "cross-dj-pro",
@@ -3624,13 +3645,6 @@
     "wp_id": 371,
     "modified": "2026-12-16T15:05:29",
     "title": "Netflix"
-  },
-  {
-    "slug": "duolingo",
-    "url": "https://apkmody.com/apps/duolingo",
-    "wp_id": 622,
-    "modified": "2026-12-16T15:04:09",
-    "title": "Duolingo"
   },
   {
     "slug": "pinterest",
@@ -9882,13 +9896,6 @@
     "wp_id": 19151,
     "modified": "2026-12-04T21:18:41",
     "title": "1Tap Cleaner Pro"
-  },
-  {
-    "slug": "nebula",
-    "url": "https://apkmody.com/apps/nebula",
-    "wp_id": 19131,
-    "modified": "2026-12-04T21:18:27",
-    "title": "Nebula"
   },
   {
     "slug": "papas-wingeria-to-go",
