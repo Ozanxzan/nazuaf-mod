@@ -1,12 +1,12 @@
 {
-  "merged_at": "2026-12-25T07:36:35.391Z",
+  "merged_at": "2026-12-25T16:29:11.351Z",
   "sources": {
     "an1": {
-      "ok": 57364,
+      "ok": 58364,
       "fail": 0,
       "skipped_not_app": 66,
       "fallback_wp": 0,
-      "lines": 57430
+      "lines": 58430
     },
     "apkmody-retry": {
       "ok": 1802,
@@ -16,33 +16,33 @@
       "lines": 1802
     },
     "apkmody": {
-      "ok": 15354,
+      "ok": 15404,
       "fail": 0,
       "skipped_not_app": 0,
-      "fallback_wp": 8787,
-      "lines": 15354
+      "fallback_wp": 8837,
+      "lines": 15404
     },
     "modyolo": {
-      "ok": 35582,
+      "ok": 35796,
       "fail": 2,
       "skipped_not_app": 0,
       "fallback_wp": 0,
-      "lines": 35584
+      "lines": 35798
     }
   },
-  "server_entries": 110102,
-  "merged_entries": 31232,
-  "duplicates_merged": 78870,
+  "server_entries": 111366,
+  "merged_entries": 31246,
+  "duplicates_merged": 80120,
   "skipped_invalid": [],
   "by_type": {
-    "game": 23086,
-    "app": 8146,
+    "game": 23097,
+    "app": 8149,
     "unknown": 0
   },
   "validation": {
     "missing_version": 259,
     "missing_size": 333,
-    "missing_package": 10819,
+    "missing_package": 10826,
     "missing_icon": 559,
     "needs_review": 979,
     "by_source_missing_version": {
@@ -60,7 +60,7 @@
     "an1+apkmody": 881,
     "apkmody": 4725,
     "apkmody+modyolo": 72,
-    "modyolo": 22174,
+    "modyolo": 22188,
     "an1": 3354,
     "an1+modyolo": 19,
     "an1+apkmody+modyolo": 7
