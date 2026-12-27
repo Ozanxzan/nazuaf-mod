@@ -1,12 +1,12 @@
 {
-  "merged_at": "2026-12-27T16:02:53.026Z",
+  "merged_at": "2026-12-27T21:23:18.700Z",
   "sources": {
     "an1": {
-      "ok": 63634,
+      "ok": 63902,
       "fail": 0,
       "skipped_not_app": 66,
       "fallback_wp": 0,
-      "lines": 63700
+      "lines": 63968
     },
     "apkmody-retry": {
       "ok": 1802,
@@ -16,23 +16,23 @@
       "lines": 1802
     },
     "apkmody": {
-      "ok": 15706,
+      "ok": 15756,
       "fail": 0,
       "skipped_not_app": 0,
-      "fallback_wp": 9137,
-      "lines": 15706
+      "fallback_wp": 9187,
+      "lines": 15756
     },
     "modyolo": {
-      "ok": 36292,
+      "ok": 36351,
       "fail": 2,
       "skipped_not_app": 0,
       "fallback_wp": 0,
-      "lines": 36294
+      "lines": 36353
     }
   },
-  "server_entries": 117434,
+  "server_entries": 117811,
   "merged_entries": 31248,
-  "duplicates_merged": 86186,
+  "duplicates_merged": 86563,
   "skipped_invalid": [],
   "by_type": {
     "game": 23099,
