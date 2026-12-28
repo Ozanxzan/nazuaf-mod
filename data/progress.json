@@ -1,24 +1,24 @@
 {
   "an1": {
-    "total": 4334,
-    "ok": 69138,
+    "total": 4333,
+    "ok": 70140,
     "fail": 0,
     "skipped_not_app": 131,
     "fallback_wp": 0,
-    "batches": 175,
-    "done": 69269,
-    "last_batch_at": "2026-12-28T07:56:57.147Z",
-    "refreshBucket": 1
+    "batches": 178,
+    "done": 70271,
+    "last_batch_at": "2026-12-28T21:42:17.525Z",
+    "refreshBucket": 2
   },
   "modyolo": {
-    "total": 23175,
-    "ok": 41628,
+    "total": 23193,
+    "ok": 41779,
     "fail": 2,
     "skipped_not_app": 0,
     "fallback_wp": 0,
-    "batches": 124,
-    "done": 41630,
-    "last_batch_at": "2026-12-28T07:57:39.609Z"
+    "batches": 125,
+    "done": 41781,
+    "last_batch_at": "2026-12-28T21:42:53.448Z"
   },
   "apkmody": {
     "total": 4914,
