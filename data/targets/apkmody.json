@@ -1,24 +1,31 @@
 [
   {
-    "slug": "garena-free-fire-max",
-    "url": "https://apkmody.com/games/garena-free-fire-max",
-    "wp_id": 1143,
-    "modified": "2026-12-26T16:56:06",
-    "title": "Garena Free Fire MAX"
+    "slug": "vphonegaga",
+    "url": "https://apkmody.com/apps/vphonegaga",
+    "wp_id": 19651,
+    "modified": "2026-12-28T08:30:38",
+    "title": "VPhoneGaga"
   },
   {
     "slug": "garena-free-fire",
     "url": "https://apkmody.com/games/garena-free-fire",
     "wp_id": 1069,
-    "modified": "2026-12-26T16:55:37",
+    "modified": "2026-12-28T08:18:16",
     "title": "Free Fire"
   },
   {
     "slug": "block-blast-adventure-master",
     "url": "https://apkmody.com/games/block-blast-adventure-master",
     "wp_id": 9043,
-    "modified": "2026-12-25T10:45:12",
+    "modified": "2026-12-28T07:52:11",
     "title": "Block Blast!"
+  },
+  {
+    "slug": "garena-free-fire-max",
+    "url": "https://apkmody.com/games/garena-free-fire-max",
+    "wp_id": 1143,
+    "modified": "2026-12-26T16:56:06",
+    "title": "Garena Free Fire MAX"
   },
   {
     "slug": "zfont-3-emoji-font-changer",
@@ -490,13 +497,6 @@
     "title": "WEBTOON"
   },
   {
-    "slug": "raid-shadow-legends",
-    "url": "https://apkmody.com/games/raid-shadow-legends",
-    "wp_id": 10719,
-    "modified": "2026-12-20T01:21:01",
-    "title": "RAID: Shadow Legends"
-  },
-  {
     "slug": "radaromega",
     "url": "https://apkmody.com/apps/radaromega",
     "wp_id": 10713,
@@ -740,13 +740,6 @@
     "wp_id": 10555,
     "modified": "2026-12-20T00:51:15",
     "title": "My Sushi Story"
-  },
-  {
-    "slug": "race-rocket-arena-car-extreme",
-    "url": "https://apkmody.com/games/race-rocket-arena-car-extreme",
-    "wp_id": 10549,
-    "modified": "2026-12-20T00:50:53",
-    "title": "RACE: Rocket Arena Car Extreme"
   },
   {
     "slug": "alltrails",
@@ -5390,6 +5383,13 @@
     "title": "vFlat Scan"
   },
   {
+    "slug": "vidma-record",
+    "url": "https://apkmody.com/apps/vidma-record",
+    "wp_id": 14854,
+    "modified": "2026-12-14T16:12:20",
+    "title": "Vidma Record"
+  },
+  {
     "slug": "moviebox",
     "url": "https://apkmody.com/apps/moviebox",
     "wp_id": 27855,
@@ -5976,6 +5976,13 @@
     "wp_id": 15034,
     "modified": "2026-12-12T01:22:43",
     "title": "Background Video Recorder Pro"
+  },
+  {
+    "slug": "dawn-restart-survival",
+    "url": "https://apkmody.com/games/dawn-restart-survival",
+    "wp_id": 15026,
+    "modified": "2026-12-12T01:22:28",
+    "title": "Dawn Restart: Survival"
   },
   {
     "slug": "chaos-rush",
@@ -7126,11 +7133,11 @@
     "title": "N0va Desktop"
   },
   {
-    "slug": "five-dates",
-    "url": "https://apkmody.com/games/five-dates",
-    "wp_id": 16321,
-    "modified": "2026-12-11T01:30:36",
-    "title": "Five Dates"
+    "slug": "no-place-for-bravery",
+    "url": "https://apkmody.com/games/no-place-for-bravery",
+    "wp_id": 16297,
+    "modified": "2026-12-11T01:30:20",
+    "title": "No Place for Bravery"
   },
   {
     "slug": "loverz",
@@ -7819,11 +7826,11 @@
     "title": "Pepi Wonder World: Magic Isle!"
   },
   {
-    "slug": "royal-revolt-2",
-    "url": "https://apkmody.com/games/royal-revolt-2",
-    "wp_id": 16728,
-    "modified": "2026-12-09T22:22:37",
-    "title": "Royal Revolt 2"
+    "slug": "moonlight-blade",
+    "url": "https://apkmody.com/games/moonlight-blade",
+    "wp_id": 16846,
+    "modified": "2026-12-09T22:19:38",
+    "title": "Moonlight Blade"
   },
   {
     "slug": "picturethis",
@@ -10505,13 +10512,6 @@
     "wp_id": 19642,
     "modified": "2026-12-04T16:54:02",
     "title": "Guitar Band: Rock Battle"
-  },
-  {
-    "slug": "vphonegaga",
-    "url": "https://apkmody.com/apps/vphonegaga",
-    "wp_id": 19651,
-    "modified": "2026-12-04T16:53:28",
-    "title": "VPhoneGaga"
   },
   {
     "slug": "ark-survival-evolved",
