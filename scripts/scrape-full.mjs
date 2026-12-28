@@ -32,11 +32,31 @@ function normalizeAn1Url(u) {
     .replace(/[е]/g, 'e').replace(/[р]/g, 'p').replace(/[х]/g, 'x').replace(/[у]/g, 'y');
 }
 
-async function wpList(base, page, perPage = 100) {
+// Daftar post WP API dengan retry seperti fetchText: 429/5xx (mis. 522
+// Cloudflare saat origin APKMody mati sesaat) dan error jaringan diulang
+// dengan backoff, 4xx lain langsung gagal. Header total tetap dibaca,
+// jadi tidak bisa memakai fetchText yang hanya mengembalikan teks.
+export async function wpList(base, page, perPage = 100, opts = {}) {
+  const { retries = 3, timeoutMs = 60000, backoffMs = 1000, fetchFn = globalThis.fetch } = opts;
   const url = `${base}/wp-json/wp/v2/posts?per_page=${perPage}&page=${page}&orderby=modified&order=desc&_fields=id,slug,link,modified,title,categories`;
-  const res = await fetch(url, { headers: UA });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  return { posts: await res.json(), total: parseInt(res.headers.get('x-wp-total') || '0', 10), totalPages: parseInt(res.headers.get('x-wp-totalpages') || '0', 10) };
+  let lastErr;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      const res = await fetchFn(url, { headers: UA, signal: AbortSignal.timeout(timeoutMs) });
+      if (!res.ok) {
+        const err = new Error(`HTTP ${res.status} for ${url}`);
+        if (res.status !== 429 && res.status < 500) throw err;
+        lastErr = err;
+      } else {
+        return { posts: await res.json(), total: parseInt(res.headers.get('x-wp-total') || '0', 10), totalPages: parseInt(res.headers.get('x-wp-totalpages') || '0', 10) };
+      }
+    } catch (err) {
+      if (/^HTTP 4/.test(err.message) && !err.message.startsWith('HTTP 429')) throw err;
+      lastErr = err;
+    }
+    if (attempt < retries) await sleep(backoffMs * 2 ** attempt);
+  }
+  throw lastErr;
 }
 
 export async function buildTargets(source) {
@@ -45,7 +65,12 @@ export async function buildTargets(source) {
     const first = await wpList('https://apkmody.com', 1);
     const pages = [first];
     const rest = await runPool(Array.from({ length: (first.totalPages || 1) - 1 }, (_, i) => i + 2), (p) => wpList('https://apkmody.com', p), 5, 100);
-    for (const r of rest) if (r.ok) pages.push(r.value);
+    // Satu halaman gagal sesudah retry = daftar tidak lengkap; jangan
+    // timpa targets lama dengan daftar terpotong, biar runFull melewati
+    // sumber ini dan mencoba lagi di run berikutnya.
+    const gagal = rest.find((r) => !r.ok);
+    if (gagal) throw gagal.error;
+    for (const r of rest) pages.push(r.value);
     const seen = new Map();
     for (const { posts } of pages) for (const p of posts || []) {
       if (/^https:\/\/apkmody\.com\/(games|apps)\//.test(p.link) && !seen.has(p.slug)) seen.set(p.slug, p);
@@ -220,16 +245,27 @@ export async function runFull(opts = {}) {
   mkdirSync(SERVERS_DIR, { recursive: true });
   const progress = loadProgress();
   const summary = {};
+  let sumberJalan = 0;
   for (const source of sources) {
     const cfg = SOURCE_CONFIG[source];
     let targets;
     const targetFile = join(TARGETS_DIR, `${source}.json`);
-    if (existsSync(targetFile) && !opts.rebuildTargets) {
-      targets = JSON.parse(readFileSync(targetFile, 'utf8'));
-    } else {
-      console.log(`[${source}] membangun daftar target...`);
-      targets = await buildTargets(source);
+    try {
+      if (existsSync(targetFile) && !opts.rebuildTargets) {
+        targets = JSON.parse(readFileSync(targetFile, 'utf8'));
+      } else {
+        console.log(`[${source}] membangun daftar target...`);
+        targets = await buildTargets(source);
+      }
+    } catch (err) {
+      // Satu sumber mati (mis. APKMody 522) tidak boleh menggagalkan
+      // seluruh sync: progres sumber lain tetap harus ter-commit.
+      // Sumber ini dicoba lagi di run berikutnya.
+      console.log(`::warning::[${source}] daftar target gagal dibangun, sumber dilewati run ini: ${err.message}`);
+      summary[source] = { skipped: true, error: String(err.message) };
+      continue;
     }
+    sumberJalan++;
     const done = loadDone(source);
     const state = progress[source] || (progress[source] = { total: targets.length, ok: 0, fail: 0, skipped_not_app: 0, fallback_wp: 0, batches: 0 });
     state.total = targets.length;
@@ -301,6 +337,8 @@ export async function runFull(opts = {}) {
     summary[source] = { ...state };
   }
   saveProgress(progress);
+  // Semua sumber gagal = sync memang gagal, workflow harus merah.
+  if (sumberJalan === 0) throw new Error(`semua sumber gagal membangun daftar target: ${Object.entries(summary).map(([s, v]) => `${s}: ${v.error}`).join('; ')}`);
   return summary;
 }
 

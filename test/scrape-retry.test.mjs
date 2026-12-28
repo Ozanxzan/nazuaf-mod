@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { loadDoneFromFile, isTargetNewer, pickRefreshSlice, AN1_REFRESH_PER_RUN } from '../scripts/scrape-full.mjs';
+import { loadDoneFromFile, isTargetNewer, pickRefreshSlice, AN1_REFRESH_PER_RUN, wpList } from '../scripts/scrape-full.mjs';
 import { mergeServers } from '../scripts/lib/merge.mjs';
 
 test('loadDoneFromFile: Map slug->catatan, fallback-wp menghapus, baris terakhir menang', () => {
@@ -80,4 +80,30 @@ test('mergeServers: duplikat sumber sama memakai baris paling lengkap', () => {
   // Urutan terbalik pun hasilnya sama.
   const r2 = mergeServers([full, fallback]);
   assert.equal(r2.apps[0].version, '6.38.12');
+});
+
+test('wpList: retry HTTP 522 lalu sukses, 404 tidak di-retry', async () => {
+  const resp = (status, posts = []) => ({
+    ok: status >= 200 && status < 300,
+    status,
+    headers: { get: (k) => (k === 'x-wp-total' ? '7' : k === 'x-wp-totalpages' ? '1' : null) },
+    json: async () => posts,
+  });
+  let calls = 0;
+  const flaky = async () => (++calls < 3 ? resp(522) : resp(200, [{ slug: 'a' }]));
+  const r = await wpList('https://apkmody.com', 1, 100, { fetchFn: flaky, retries: 3, backoffMs: 1 });
+  assert.equal(calls, 3);
+  assert.deepEqual(r.posts, [{ slug: 'a' }]);
+  assert.equal(r.total, 7);
+  assert.equal(r.totalPages, 1);
+
+  calls = 0;
+  const down = async () => { calls++; return resp(522); };
+  await assert.rejects(() => wpList('https://apkmody.com', 1, 100, { fetchFn: down, retries: 2, backoffMs: 1 }), /HTTP 522/);
+  assert.equal(calls, 3);
+
+  calls = 0;
+  const missing = async () => { calls++; return resp(404); };
+  await assert.rejects(() => wpList('https://apkmody.com', 1, 100, { fetchFn: missing, retries: 3, backoffMs: 1 }), /HTTP 404/);
+  assert.equal(calls, 1);
 });
